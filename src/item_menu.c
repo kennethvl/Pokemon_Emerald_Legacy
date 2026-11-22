@@ -3263,9 +3263,32 @@ static void SortBagItems(u8 taskId)
     u16 *scrollPos = &gBagPosition.scrollPosition[gBagPosition.pocket];
     u16 *cursorPos = &gBagPosition.cursorPosition[gBagPosition.pocket];
 
+    u16 selectedItem = BagGetItemIdByPocketPosition(gBagPosition.pocket + 1, *scrollPos + *cursorPos);
+    u16 i;
+    u16 numStacks = gBagMenu->numItemStacks[gBagPosition.pocket];
+    u16 maxScroll = (numStacks > gBagMenu->numShownItems[gBagPosition.pocket]) ? numStacks - gBagMenu->numShownItems[gBagPosition.pocket] : 0;
+
     RemoveContextWindow();
     
     SortItemsInBag(gBagPosition.pocket, tSortType);
+
+    // Make the cursor follow the selected item to its new position
+    for (i = 0; i + 1 < numStacks; i++)
+    {
+        if (BagGetItemIdByPocketPosition(gBagPosition.pocket + 1, i) == selectedItem)
+        {
+            if (i < *cursorPos)
+                *cursorPos = i;
+            *scrollPos = i - *cursorPos;
+            if (*scrollPos > maxScroll)
+            {
+                *scrollPos = maxScroll;
+                *cursorPos = i - maxScroll;
+            }
+            break;
+        }
+    }
+
     DestroyListMenuTask(data[0], scrollPos, cursorPos);
     UpdatePocketListPosition(gBagPosition.pocket);
     LoadBagItemListBuffers(gBagPosition.pocket);
