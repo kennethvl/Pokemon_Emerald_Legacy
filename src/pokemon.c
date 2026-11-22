@@ -3314,7 +3314,20 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
 
     if (IS_TYPE_PHYSICAL(type))
     {
-        if (gCritMultiplier == 2)
+        // Secret Power uses the attacker's higher offensive stat (Attack or Sp. Attack)
+        if (move == MOVE_SECRET_POWER && attacker->spAttack > attacker->attack)
+        {
+            if (gCritMultiplier == 2)
+            {
+                if (attacker->statStages[STAT_SPATK] > DEFAULT_STAT_STAGE)
+                    APPLY_STAT_MOD(damage, attacker, spAttack, STAT_SPATK)
+                else
+                    damage = spAttack;
+            }
+            else
+                APPLY_STAT_MOD(damage, attacker, spAttack, STAT_SPATK)
+        }
+        else if (gCritMultiplier == 2)
         {
             // Critical hit, if attacker has lost attack stat stages then ignore stat drop
             if (attacker->statStages[STAT_ATK] > DEFAULT_STAT_STAGE)
