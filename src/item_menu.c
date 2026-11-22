@@ -1128,6 +1128,7 @@ static void Task_CloseBagMenu(u8 taskId)
 void UpdatePocketItemList(u8 pocketId)
 {
     u16 i;
+    u8 sortMode;
     struct BagPocket *pocket = &gBagPockets[pocketId];
     switch (pocketId)
     {
@@ -1139,6 +1140,11 @@ void UpdatePocketItemList(u8 pocketId)
         CompactItemsInBagPocket(pocket);
         break;
     }
+
+    // Keep the pocket sorted the way the player last sorted it (new items get slotted in)
+    sortMode = (gSaveBlock2Ptr->frontier.bagSortModes >> (pocketId * 2)) & 3;
+    if (sortMode != 0)
+        SortItemsInBag(pocketId, sortMode - 1);
 
     gBagMenu->numItemStacks[pocketId] = 0;
 
@@ -1547,6 +1553,8 @@ static void DoItemSwap(u8 taskId)
     else
     {
         MoveItemSlotInList(gBagPockets[gBagPosition.pocket].itemSlots, tListPosition, realPos);
+        // A manual rearrangement overrides the auto-sort for this pocket
+        gSaveBlock2Ptr->frontier.bagSortModes &= ~(3 << (gBagPosition.pocket * 2));
         gBagMenu->toSwapPos = NOT_SWAPPING;
         DestroyListMenuTask(tListTaskId, scrollPos, cursorPos);
         if (tListPosition < realPos)
@@ -3271,6 +3279,8 @@ static void SortBagItems(u8 taskId)
     RemoveContextWindow();
     
     SortItemsInBag(gBagPosition.pocket, tSortType);
+    gSaveBlock2Ptr->frontier.bagSortModes &= ~(3 << (gBagPosition.pocket * 2));
+    gSaveBlock2Ptr->frontier.bagSortModes |= (tSortType + 1) << (gBagPosition.pocket * 2);
 
     // Make the cursor follow the selected item to its new position
     for (i = 0; i + 1 < numStacks; i++)
