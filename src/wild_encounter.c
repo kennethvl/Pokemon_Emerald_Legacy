@@ -173,10 +173,11 @@ static bool8 CheckFeebas(void)
     return FALSE;
 }
 
-// Replaces each Feebas fishing spot on Route 119 with pond water so the spots are visible.
+// Marks each Feebas fishing spot on Route 119 by drawing it as pond water, and puts back the
+// normal tile on anything that was marked for an earlier set of spots (a saved map view
+// restores old marks, and the spots move whenever the Dewford trend changes).
 // Spots are numbered by counting surfable tiles left to right, top to bottom, so walk the
-// whole map in that order and swap the tile whenever the running count hits a Feebas spot.
-// Only the loaded map is changed, not the saved map data.
+// whole map in that order. Only the loaded map is changed, not the saved map data.
 void MarkFeebasTiles(void)
 {
     u8 i;
@@ -190,7 +191,10 @@ void MarkFeebasTiles(void)
     {
         for (x = 0; x < gMapHeader.mapLayout->width; x++)
         {
+            u16 originalBlock;
+            bool8 isFeebasSpot = FALSE;
             u8 behavior = MapGridGetMetatileBehaviorAt(x + MAP_OFFSET, y + MAP_OFFSET);
+
             if (MetatileBehavior_IsSurfableAndNotWaterfall(behavior) != TRUE)
                 continue;
 
@@ -199,10 +203,16 @@ void MarkFeebasTiles(void)
             {
                 if (spotId == feebasSpots[i])
                 {
-                    MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_General_ReflectiveWater);
+                    isFeebasSpot = TRUE;
                     break;
                 }
             }
+
+            originalBlock = gMapHeader.mapLayout->map[y * gMapHeader.mapLayout->width + x];
+            if (isFeebasSpot)
+                MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_General_ReflectiveWater | (originalBlock & MAPGRID_COLLISION_MASK));
+            else if (MapGridGetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET) == METATILE_General_ReflectiveWater)
+                MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, originalBlock);
         }
     }
 }
