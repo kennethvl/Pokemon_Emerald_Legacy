@@ -114,6 +114,7 @@ static unsigned char AllAtLeast(const unsigned char *values, unsigned char max)
 unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char isEgg,
                                            const unsigned char *ivs, unsigned char maxIV,
                                            const unsigned char *evs, unsigned char maxEV,
+                                           const unsigned char *contest, unsigned char maxContest,
                                            unsigned char ability0, unsigned char ability1)
 {
     if (isEgg)
@@ -124,6 +125,8 @@ unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char 
         return AllAtLeast(ivs, maxIV);
     case MODLOGIC_MOM_SERVICE_MAX_EVS:
         return AllAtLeast(evs, maxEV);
+    case MODLOGIC_MOM_SERVICE_MAX_CONTEST:
+        return AllAtLeast(contest, maxContest);
     case MODLOGIC_MOM_SERVICE_ABILITY:
         return !ModLogic_CanSwapAbility(ability0, ability1);
     default:

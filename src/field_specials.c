@@ -2423,7 +2423,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_MOM_MAIN:
         task->tMaxItemsOnScreen = 5;
-        task->tNumItems = 7;
+        task->tNumItems = 8;
         task->tLeft = 1;
         task->tTop = 1;
         task->tWidth = 14;
@@ -2454,6 +2454,7 @@ static const u8 sText_MomAbility[] = _("ABILITY");
 static const u8 sText_MomHiddenPower[] = _("HIDDEN POWER");
 static const u8 sText_MomMaxEVs[] = _("MAX EVs");
 static const u8 sText_MomRelearnMoves[] = _("RELEARN MOVES");
+static const u8 sText_MomMaxContest[] = _("MAX CONTEST");
 
 static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] =
 {
@@ -2635,6 +2636,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         sText_MomHiddenPower,
         sText_MomMaxEVs,
         sText_MomRelearnMoves,
+        sText_MomMaxContest,
         gText_Cancel
     }
 };

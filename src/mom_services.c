@@ -15,6 +15,9 @@
 #include "constants/pkmn_center_mom.h"
 #include "constants/pokemon.h"
 
+#define NUM_CONTEST_VALUES 6 // Cool, Beauty, Cute, Smart, Tough, Sheen
+#define MAX_CONTEST_VALUE  255
+
 // Mom's services work on a struct BoxPokemon, so the same code handles party Pokémon (&gPlayerParty[i].box)
 // and Pokémon in the PC boxes. The PC (pokemon_storage_system.c) runs the menus and messages.
 
@@ -59,10 +62,23 @@ static void GetBoxMonEVs(struct BoxPokemon *boxMon, u8 *evs)
         evs[i] = GetBoxMonData(boxMon, sEVMonData[i]);
 }
 
+static const u8 sContestMonData[NUM_CONTEST_VALUES] =
+{
+    MON_DATA_COOL, MON_DATA_BEAUTY, MON_DATA_CUTE, MON_DATA_SMART, MON_DATA_TOUGH, MON_DATA_SHEEN,
+};
+
+static void GetBoxMonContestValues(struct BoxPokemon *boxMon, u8 *values)
+{
+    u8 i;
+
+    for (i = 0; i < NUM_CONTEST_VALUES; i++)
+        values[i] = GetBoxMonData(boxMon, sContestMonData[i]);
+}
+
 // Called for every icon the PC shows, so it only reads the data the service needs.
 bool8 Mom_IsServiceUseless(u8 service, struct BoxPokemon *boxMon)
 {
-    u8 ivs[NUM_STATS] = {0}, evs[NUM_STATS] = {0};
+    u8 ivs[NUM_STATS] = {0}, evs[NUM_STATS] = {0}, contest[NUM_CONTEST_VALUES] = {0};
     u16 species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
 
     if (species == SPECIES_NONE)
@@ -71,8 +87,11 @@ bool8 Mom_IsServiceUseless(u8 service, struct BoxPokemon *boxMon)
         GetBoxMonIVs(boxMon, ivs);
     else if (service == MODLOGIC_MOM_SERVICE_MAX_EVS)
         GetBoxMonEVs(boxMon, evs);
+    else if (service == MODLOGIC_MOM_SERVICE_MAX_CONTEST)
+        GetBoxMonContestValues(boxMon, contest);
     return ModLogic_MomServiceIsUseless(service, GetBoxMonData(boxMon, MON_DATA_IS_EGG),
                                         ivs, MAX_PER_STAT_IVS, evs, MAX_PER_STAT_EVS,
+                                        contest, MAX_CONTEST_VALUE,
                                         gSpeciesInfo[species].abilities[0], gSpeciesInfo[species].abilities[1]);
 }
 
@@ -153,6 +172,17 @@ void Mom_ApplyMaxEVs(struct BoxPokemon *boxMon)
     for (i = 0; i < NUM_STATS; i++)
         SetBoxMonData(boxMon, sEVMonData[i], &maxEV);
     RecalcStatsIfParty(boxMon);
+}
+
+// ---- Max Contest Stats: Cool, Beauty, Cute, Smart, Tough and Sheen to 255 ----
+
+void Mom_ApplyMaxContestStats(struct BoxPokemon *boxMon)
+{
+    u8 maxValue = MAX_CONTEST_VALUE;
+    u8 i;
+
+    for (i = 0; i < NUM_CONTEST_VALUES; i++)
+        SetBoxMonData(boxMon, sContestMonData[i], &maxValue);
 }
 
 // ---- Ability change: switch between the species' two abilities (like an Ability Capsule) ----

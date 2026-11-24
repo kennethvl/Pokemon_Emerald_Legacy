@@ -48,14 +48,17 @@ unsigned char ModLogic_OtherAbilitySlot(unsigned char slot);
 #define MODLOGIC_MOM_SERVICE_HIDDEN_POWER   3
 #define MODLOGIC_MOM_SERVICE_MAX_EVS        4
 #define MODLOGIC_MOM_SERVICE_RELEARN_MOVES  5
-#define MODLOGIC_MOM_NUM_SERVICES           6
+#define MODLOGIC_MOM_SERVICE_MAX_CONTEST    6
+#define MODLOGIC_MOM_NUM_SERVICES           7
 
 // TRUE if the service can't do anything for this Pokémon, so the PC dims its icon and refuses it:
-// Eggs for every service, all IVs at maxIV (Hyper Training), all EVs at maxEV (Max EVs), or only one
-// ability (Ability). ivs/evs order: HP, Attack, Defense, Speed, Sp. Attack, Sp. Defense.
+// Eggs for every service, all IVs at maxIV (Hyper Training), all EVs at maxEV (Max EVs), all contest
+// values at maxContest (Max Contest Stats), or only one ability (Ability). ivs/evs order: HP, Attack,
+// Defense, Speed, Sp. Attack, Sp. Defense. contest order: Cool, Beauty, Cute, Smart, Tough, Sheen.
 unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char isEgg,
                                            const unsigned char *ivs, unsigned char maxIV,
                                            const unsigned char *evs, unsigned char maxEV,
+                                           const unsigned char *contest, unsigned char maxContest,
                                            unsigned char ability0, unsigned char ability1);
 
 // --- Mom's dialogue -----------------------------------------------------------------------------
