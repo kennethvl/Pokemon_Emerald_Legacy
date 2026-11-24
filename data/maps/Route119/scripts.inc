@@ -6,6 +6,7 @@
 Route119_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route119_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, Route119_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, Route119_OnLoad
 	.byte 0
 
 Route119_OnResume:
@@ -24,6 +25,10 @@ Route119_EventScript_TryRemoveRaikou::
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_NopReturn
 	removeobject LOCALID_RAIKOU
 	return
+
+Route119_OnLoad:
+	special MarkFeebasTiles
+	end
 
 Route119_OnTransition:
 	call_if_unset FLAG_CAUGHT_RAIKOU, Route119_EventScript_TryShowRaikou

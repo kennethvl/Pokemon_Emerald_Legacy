@@ -20,6 +20,7 @@
 #include "constants/game_stat.h"
 #include "constants/items.h"
 #include "constants/layouts.h"
+#include "constants/metatile_labels.h"
 #include "constants/weather.h"
 
 extern const u8 EventScript_RepelWoreOff[];
@@ -106,6 +107,31 @@ static u16 GetFeebasFishingSpotId(s16 targetX, s16 targetY, u8 section)
     return spotId + 1;
 }
 
+// Fills spots with the NUM_FEEBAS_SPOTS fishing spot ids that currently hold Feebas.
+// The ids are determined by the Dewford trend seed, so they change when the trend does.
+static void GetFeebasSpots(u16 *spots)
+{
+    u8 i;
+
+    FeebasSeedRng(gSaveBlock1Ptr->dewfordTrends[0].rand);
+
+    // Assign each Feebas spot to a random fishing spot.
+    // Randomness is fixed depending on the seed above.
+    for (i = 0; i != NUM_FEEBAS_SPOTS;)
+    {
+        spots[i] = FeebasRandom() % NUM_FISHING_SPOTS;
+        if (spots[i] == 0)
+            spots[i] = NUM_FISHING_SPOTS;
+
+        // < 1 below is a pointless check, it will never be TRUE.
+        // >= 4 to skip fishing spots 1-3, because these are inaccessible
+        // spots at the top of the map, at (9,7), (7,13), and (15,16).
+        // The first accessible fishing spot is spot 4 at (18,18).
+        if (spots[i] < 1 || spots[i] >= 4)
+            i++;
+    }
+}
+
 static bool8 CheckFeebas(void)
 {
     u8 i;
@@ -133,23 +159,7 @@ static bool8 CheckFeebas(void)
         if (Random() % 100 > 49)
             return FALSE;
 
-        FeebasSeedRng(gSaveBlock1Ptr->dewfordTrends[0].rand);
-
-        // Assign each Feebas spot to a random fishing spot.
-        // Randomness is fixed depending on the seed above.
-        for (i = 0; i != NUM_FEEBAS_SPOTS;)
-        {
-            feebasSpots[i] = FeebasRandom() % NUM_FISHING_SPOTS;
-            if (feebasSpots[i] == 0)
-                feebasSpots[i] = NUM_FISHING_SPOTS;
-
-            // < 1 below is a pointless check, it will never be TRUE.
-            // >= 4 to skip fishing spots 1-3, because these are inaccessible
-            // spots at the top of the map, at (9,7), (7,13), and (15,16).
-            // The first accessible fishing spot is spot 4 at (18,18).
-            if (feebasSpots[i] < 1 || feebasSpots[i] >= 4)
-                i++;
-        }
+        GetFeebasSpots(feebasSpots);
 
         // Check which fishing spot the player is at, and see if
         // it matches any of the Feebas spots.
@@ -161,6 +171,40 @@ static bool8 CheckFeebas(void)
         }
     }
     return FALSE;
+}
+
+// Replaces each Feebas fishing spot on Route 119 with pond water so the spots are visible.
+// Spots are numbered by counting surfable tiles left to right, top to bottom, so walk the
+// whole map in that order and swap the tile whenever the running count hits a Feebas spot.
+// Only the loaded map is changed, not the saved map data.
+void MarkFeebasTiles(void)
+{
+    u8 i;
+    u16 x, y;
+    u16 spotId = 0;
+    u16 feebasSpots[NUM_FEEBAS_SPOTS];
+
+    GetFeebasSpots(feebasSpots);
+
+    for (y = 0; y < gMapHeader.mapLayout->height; y++)
+    {
+        for (x = 0; x < gMapHeader.mapLayout->width; x++)
+        {
+            u8 behavior = MapGridGetMetatileBehaviorAt(x + MAP_OFFSET, y + MAP_OFFSET);
+            if (MetatileBehavior_IsSurfableAndNotWaterfall(behavior) != TRUE)
+                continue;
+
+            spotId++;
+            for (i = 0; i < NUM_FEEBAS_SPOTS; i++)
+            {
+                if (spotId == feebasSpots[i])
+                {
+                    MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_General_ReflectiveWater);
+                    break;
+                }
+            }
+        }
+    }
 }
 
 static u16 FeebasRandom(void)
