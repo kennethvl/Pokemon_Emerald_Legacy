@@ -496,7 +496,9 @@ static bool32 ShouldDoNearbyMessage(void)
     {
         if (GetMatchCallMapSec(selection) == gMapHeader.regionMapSectionId)
         {
-            if (!gSaveBlock1Ptr->trainerRematches[state->matchCallEntries[selection].headerId])
+            // Beaten trainers always request a rematch instead of the "nearby" message.
+            if (!gSaveBlock1Ptr->trainerRematches[state->matchCallEntries[selection].headerId]
+             && !HasTrainerBeenFought(GetTrainerIdxByRematchIdx(state->matchCallEntries[selection].headerId)))
                 return TRUE;
         }
     }
