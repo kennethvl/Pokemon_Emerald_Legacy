@@ -1160,7 +1160,7 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
         [MOVE_EARTHQUAKE] =
             {
                 .effect = EFFECT_EARTHQUAKE,
-                .power = 100,
+                .power = 125,
                 .type = TYPE_GROUND,
                 .accuracy = 100,
                 .pp = 10,
@@ -1186,7 +1186,7 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
         [MOVE_DIG] =
             {
                 .effect = EFFECT_SEMI_INVULNERABLE,
-                .power = 70,
+                .power = 125,
                 .type = TYPE_GROUND,
                 .accuracy = 100,
                 .pp = 20,
