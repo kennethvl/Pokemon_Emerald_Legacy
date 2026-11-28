@@ -20,6 +20,9 @@ void Mom_ApplyMaxEVs(struct BoxPokemon *boxMon);
 // Max Contest Stats (Cool, Beauty, Cute, Smart, Tough and Sheen to 255)
 void Mom_ApplyMaxContestStats(struct BoxPokemon *boxMon);
 
+// Max Happiness (friendship to 255)
+void Mom_ApplyMaxFriendship(struct BoxPokemon *boxMon);
+
 // Ability
 u8 Mom_GetOtherAbility(struct BoxPokemon *boxMon);
 void Mom_ApplyAbilitySwap(struct BoxPokemon *boxMon);

@@ -92,7 +92,8 @@ bool8 Mom_IsServiceUseless(u8 service, struct BoxPokemon *boxMon)
     return ModLogic_MomServiceIsUseless(service, GetBoxMonData(boxMon, MON_DATA_IS_EGG),
                                         ivs, MAX_PER_STAT_IVS, evs, MAX_PER_STAT_EVS,
                                         contest, MAX_CONTEST_VALUE,
-                                        gSpeciesInfo[species].abilities[0], gSpeciesInfo[species].abilities[1]);
+                                        gSpeciesInfo[species].abilities[0], gSpeciesInfo[species].abilities[1],
+                                        GetBoxMonData(boxMon, MON_DATA_FRIENDSHIP), MAX_FRIENDSHIP);
 }
 
 // ---- Hyper Training: raise IVs to 31 ----
@@ -183,6 +184,15 @@ void Mom_ApplyMaxContestStats(struct BoxPokemon *boxMon)
 
     for (i = 0; i < NUM_CONTEST_VALUES; i++)
         SetBoxMonData(boxMon, sContestMonData[i], &maxValue);
+}
+
+// ---- Max Happiness: friendship to 255 ----
+
+void Mom_ApplyMaxFriendship(struct BoxPokemon *boxMon)
+{
+    u8 maxFriendship = MAX_FRIENDSHIP;
+
+    SetBoxMonData(boxMon, MON_DATA_FRIENDSHIP, &maxFriendship);
 }
 
 // ---- Ability change: switch between the species' two abilities (like an Ability Capsule) ----

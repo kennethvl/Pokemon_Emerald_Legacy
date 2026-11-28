@@ -2832,6 +2832,7 @@ static const u8 sText_MomHyperConfirm[] = _("Max out {STR_VAR_1}?");
 static const u8 sText_MomAlreadyMaxed[] = _("That one's already maxed!");
 static const u8 sText_MomEVConfirm[] = _("Max out all its EVs?");
 static const u8 sText_MomContestConfirm[] = _("Max its contest stats?");
+static const u8 sText_MomFriendshipConfirm[] = _("Max out its happiness?");
 static const u8 sText_MomAbilityConfirm[] = _("Switch to {STR_VAR_1}?");
 static const u8 sText_MomNatureNow[] = _("Its nature now: {STR_VAR_1}");
 static const u8 sText_MomNatureConfirm[] = _("Change it to {STR_VAR_1}?");
@@ -3049,6 +3050,9 @@ static void MomApplyService(struct BoxPokemon *boxMon)
     case MODLOGIC_MOM_SERVICE_MAX_CONTEST:
         Mom_ApplyMaxContestStats(boxMon);
         break;
+    case MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP:
+        Mom_ApplyMaxFriendship(boxMon);
+        break;
     }
 }
 
@@ -3108,6 +3112,9 @@ static void Task_MomService(u8 taskId)
             break;
         case MODLOGIC_MOM_SERVICE_MAX_CONTEST:
             MomAskYesNo(sText_MomContestConfirm);
+            break;
+        case MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP:
+            MomAskYesNo(sText_MomFriendshipConfirm);
             break;
         case MODLOGIC_MOM_SERVICE_RELEARN_MOVES:
         default:
@@ -3188,7 +3195,8 @@ static void Task_MomService(u8 taskId)
         case 1: // No
         case MENU_B_PRESSED:
             if (sMomService == MODLOGIC_MOM_SERVICE_ABILITY || sMomService == MODLOGIC_MOM_SERVICE_MAX_EVS
-                || sMomService == MODLOGIC_MOM_SERVICE_MAX_CONTEST)
+                || sMomService == MODLOGIC_MOM_SERVICE_MAX_CONTEST
+                || sMomService == MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP)
                 MomBackToChoosing();
             else
                 sStorage->state = MOMSTATE_START; // back to the stat menu / list

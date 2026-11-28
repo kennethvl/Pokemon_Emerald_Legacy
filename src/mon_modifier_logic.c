@@ -115,7 +115,8 @@ unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char 
                                            const unsigned char *ivs, unsigned char maxIV,
                                            const unsigned char *evs, unsigned char maxEV,
                                            const unsigned char *contest, unsigned char maxContest,
-                                           unsigned char ability0, unsigned char ability1)
+                                           unsigned char ability0, unsigned char ability1,
+                                           unsigned char friendship, unsigned char maxFriendship)
 {
     if (isEgg)
         return 1;
@@ -127,6 +128,8 @@ unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char 
         return AllAtLeast(evs, maxEV);
     case MODLOGIC_MOM_SERVICE_MAX_CONTEST:
         return AllAtLeast(contest, maxContest);
+    case MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP:
+        return friendship >= maxFriendship;
     case MODLOGIC_MOM_SERVICE_ABILITY:
         return !ModLogic_CanSwapAbility(ability0, ability1);
     default:

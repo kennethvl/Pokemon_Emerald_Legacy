@@ -1,6 +1,6 @@
 @ Mom, found in every Pokémon Center (after receiving the POKéDEX, and not in HARD / NUZLOCKE mode).
 @ She offers the free "modifier" services: Hyper Training, Nature, Ability and Hidden Power type changes,
-@ max EVs and the Move Relearner (level-up and Egg moves). Each service opens the PC in Mom's mode
+@ max EVs, Max Contest, Max Happiness and the Move Relearner (level-up and Egg moves). Each service opens the PC in Mom's mode
 @ (MomOpenPC in src/pokemon_storage_system.c), where the player picks any party or boxed Pokémon and the
 @ service runs without leaving the PC.
 

@@ -150,25 +150,30 @@ static void TestMomServiceIsUseless(void)
     const unsigned char someContest[6] = {255, 255, 255, 255, 255, 0}; // everything but Sheen
 
     // Hyper Training: useless only when every IV is maxed
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HYPER_TRAINING, 0, perfect, 31, someEVs, 255, someContest, 255, 1, 2), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HYPER_TRAINING, 0, oneLow, 31, maxEVs, 255, someContest, 255, 1, 2), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HYPER_TRAINING, 0, perfect, 31, someEVs, 255, someContest, 255, 1, 2, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HYPER_TRAINING, 0, oneLow, 31, maxEVs, 255, someContest, 255, 1, 2, 0, 255), 0);
     // Max EVs: useless only when every EV is maxed
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_EVS, 0, oneLow, 31, maxEVs, 255, someContest, 255, 1, 2), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_EVS, 0, perfect, 31, someEVs, 255, someContest, 255, 1, 2), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_EVS, 0, oneLow, 31, maxEVs, 255, someContest, 255, 1, 2, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_EVS, 0, perfect, 31, someEVs, 255, someContest, 255, 1, 2, 0, 255), 0);
     // Max Contest Stats: useless only when all six values (Sheen included) are maxed
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_CONTEST, 0, oneLow, 31, someEVs, 255, maxContest, 255, 1, 2), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_CONTEST, 0, oneLow, 31, someEVs, 255, someContest, 255, 1, 2), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_CONTEST, 0, oneLow, 31, someEVs, 255, maxContest, 255, 1, 2, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_CONTEST, 0, oneLow, 31, someEVs, 255, someContest, 255, 1, 2, 0, 255), 0);
     // Ability: useless with a single ability (or two identical ones)
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, oneLow, 31, someEVs, 255, someContest, 255, 65, 0), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, oneLow, 31, someEVs, 255, someContest, 255, 65, 65), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 34), 0);
+    // Max Happiness: useless only when friendship is maxed
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP, 0, oneLow, 31, someEVs, 255, someContest, 255, 1, 2, 255, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP, 0, perfect, 31, maxEVs, 255, maxContest, 255, 1, 2, 254, 255), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP, 1, perfect, 31, maxEVs, 255, maxContest, 255, 1, 2, 0, 255), 1);
+
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, oneLow, 31, someEVs, 255, someContest, 255, 65, 0, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, oneLow, 31, someEVs, 255, someContest, 255, 65, 65, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_ABILITY, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 34, 0, 255), 0);
     // Nature, Hidden Power and Relearn Moves are never dimmed by this rule
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_NATURE, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0), 0);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HIDDEN_POWER, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0), 0);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_RELEARN_MOVES, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_NATURE, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0, 0, 255), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_HIDDEN_POWER, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0, 0, 255), 0);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_RELEARN_MOVES, 0, perfect, 31, maxEVs, 255, someContest, 255, 65, 0, 0, 255), 0);
     // Eggs: always useless
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_NATURE, 1, oneLow, 31, someEVs, 255, someContest, 255, 65, 34), 1);
-    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_RELEARN_MOVES, 1, oneLow, 31, someEVs, 255, someContest, 255, 65, 34), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_NATURE, 1, oneLow, 31, someEVs, 255, someContest, 255, 65, 34, 0, 255), 1);
+    CHECK_EQ(ModLogic_MomServiceIsUseless(MODLOGIC_MOM_SERVICE_RELEARN_MOVES, 1, oneLow, 31, someEVs, 255, someContest, 255, 65, 34, 0, 255), 1);
 }
 
 static void TestMomDialogueStage(void)
