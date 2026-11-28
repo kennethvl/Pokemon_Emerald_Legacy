@@ -5146,62 +5146,44 @@ static const struct TrainerMon sParty_Miguel4[] = {
     }
 };
 
+// "EXP Farm": six Lv 100 Blissey with 0 IVs, 0 EVs and only Splash
 static const struct TrainerMon sParty_Miguel5[] = {
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_BLISSEY,
-    .heldItem = ITEM_LEFTOVERS,
-    .ability = ABILITY_SLOT_1,
-    .evs = {252, 0, 128, 0, 0, 128},
-    .moves = {MOVE_SOFT_BOILED, MOVE_SEISMIC_TOSS, MOVE_TOXIC, MOVE_THUNDER_WAVE}
-    },
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_BLISSEY,
-    .heldItem = ITEM_SITRUS_BERRY,
-    .ability = ABILITY_SLOT_1,
-    .evs = {252, 0, 0, 0, 128, 128},
-    .moves = {MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SOFT_BOILED, MOVE_CALM_MIND}
-    },
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_PERSIAN,
-    .heldItem = ITEM_SILK_SCARF,
-    .ability = ABILITY_SLOT_1,
-    .evs = {0, 252, 4, 252, 0, 0},
-    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_IRON_TAIL}
-    },
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_BLISSEY,
-    .heldItem = ITEM_QUICK_CLAW,
-    .ability = ABILITY_SLOT_1,
-    .evs = {252, 0, 128, 0, 0, 128},
-    .moves = {MOVE_SOFT_BOILED, MOVE_SEISMIC_TOSS, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}
-    },
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_DELCATTY,
-    .heldItem = ITEM_LEFTOVERS,
-    .ability = ABILITY_SLOT_1,
-    .evs = {0, 128, 0, 252, 128, 0},
-    .moves = {MOVE_DOUBLE_EDGE, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_BATON_PASS}
-    },
-    {
-    .ivs = BEST_IV_SPREAD,
-    .lvl = 70,
-    .species = SPECIES_KANGASKHAN,
-    .heldItem = ITEM_SILK_SCARF,
-    .ability = ABILITY_SLOT_1,
-    .evs = {0, 252, 4, 252, 0, 0},
-    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL}
-    }
-};
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}},
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}},
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}},
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}},
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}},
+    {.iv = 0,
+     .ivs = {0, 0, 0, 0, 0, 0},
+     .evs = {0, 0, 0, 0, 0, 0},
+     .lvl = 100,
+     .species = SPECIES_BLISSEY,
+     .moves = {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}}};
 // Winstrate House
 static const struct TrainerMon sParty_Victoria[] = {
     {
