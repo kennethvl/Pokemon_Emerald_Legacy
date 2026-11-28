@@ -590,7 +590,7 @@ static const struct TrainerMon sParty_Rose4[] = {
 static const struct TrainerMon sParty_Rose5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JUMPLUFF,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -599,7 +599,7 @@ static const struct TrainerMon sParty_Rose5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VICTREEBEL,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -608,7 +608,7 @@ static const struct TrainerMon sParty_Rose5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_EXEGGUTOR,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -617,7 +617,7 @@ static const struct TrainerMon sParty_Rose5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SCEPTILE,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -626,7 +626,7 @@ static const struct TrainerMon sParty_Rose5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CRADILY,
     .heldItem = ITEM_LEPPA_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -635,7 +635,7 @@ static const struct TrainerMon sParty_Rose5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -719,7 +719,7 @@ static const struct TrainerMon sParty_Dusty4[] = {
 static const struct TrainerMon sParty_Dusty5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SANDSLASH,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -728,7 +728,7 @@ static const struct TrainerMon sParty_Dusty5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DUGTRIO,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -737,7 +737,7 @@ static const struct TrainerMon sParty_Dusty5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLAYDOL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -746,7 +746,7 @@ static const struct TrainerMon sParty_Dusty5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARMALDO,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -755,7 +755,7 @@ static const struct TrainerMon sParty_Dusty5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLEM,
     .heldItem = ITEM_FOCUS_BAND,
     .ability = ABILITY_SLOT_1,
@@ -764,7 +764,7 @@ static const struct TrainerMon sParty_Dusty5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RELICANTH,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -924,7 +924,7 @@ static const struct TrainerMon sParty_Lola4[] = {
 static const struct TrainerMon sParty_Lola5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AZUMARILL,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_2,
@@ -933,7 +933,7 @@ static const struct TrainerMon sParty_Lola5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AZUMARILL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_2,
@@ -942,7 +942,7 @@ static const struct TrainerMon sParty_Lola5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -951,7 +951,7 @@ static const struct TrainerMon sParty_Lola5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PELIPPER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -960,7 +960,7 @@ static const struct TrainerMon sParty_Lola5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_QUAGSIRE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -969,7 +969,7 @@ static const struct TrainerMon sParty_Lola5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1039,7 +1039,7 @@ static const struct TrainerMon sParty_Ricky4[] = {
 static const struct TrainerMon sParty_Ricky5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LINOONE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1048,7 +1048,7 @@ static const struct TrainerMon sParty_Ricky5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLDUCK,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1057,7 +1057,7 @@ static const struct TrainerMon sParty_Ricky5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGLER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1066,7 +1066,7 @@ static const struct TrainerMon sParty_Ricky5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1075,7 +1075,7 @@ static const struct TrainerMon sParty_Ricky5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1084,7 +1084,7 @@ static const struct TrainerMon sParty_Ricky5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1366,7 +1366,7 @@ static const struct TrainerMon sParty_Wilton4[] = {
 static const struct TrainerMon sParty_Wilton5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -1375,7 +1375,7 @@ static const struct TrainerMon sParty_Wilton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1384,7 +1384,7 @@ static const struct TrainerMon sParty_Wilton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1393,7 +1393,7 @@ static const struct TrainerMon sParty_Wilton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1402,7 +1402,7 @@ static const struct TrainerMon sParty_Wilton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SKARMORY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1411,7 +1411,7 @@ static const struct TrainerMon sParty_Wilton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ABSOL,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -1655,7 +1655,7 @@ static const struct TrainerMon sParty_Brooke4[] = {
 static const struct TrainerMon sParty_Brooke5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PELIPPER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1664,7 +1664,7 @@ static const struct TrainerMon sParty_Brooke5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CAMERUPT,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1673,7 +1673,7 @@ static const struct TrainerMon sParty_Brooke5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1682,7 +1682,7 @@ static const struct TrainerMon sParty_Brooke5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1691,7 +1691,7 @@ static const struct TrainerMon sParty_Brooke5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -1700,7 +1700,7 @@ static const struct TrainerMon sParty_Brooke5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1806,7 +1806,7 @@ static const struct TrainerMon sParty_Valerie4[] = {
 static const struct TrainerMon sParty_Valerie5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DUSCLOPS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1815,7 +1815,7 @@ static const struct TrainerMon sParty_Valerie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SABLEYE,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -1824,7 +1824,7 @@ static const struct TrainerMon sParty_Valerie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BANETTE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1833,7 +1833,7 @@ static const struct TrainerMon sParty_Valerie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MISDREAVUS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1842,7 +1842,7 @@ static const struct TrainerMon sParty_Valerie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHEDINJA,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -1851,7 +1851,7 @@ static const struct TrainerMon sParty_Valerie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GENGAR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -1971,7 +1971,7 @@ static const struct TrainerMon sParty_Cindy5[] = {
 static const struct TrainerMon sParty_Cindy6[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DELCATTY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1980,7 +1980,7 @@ static const struct TrainerMon sParty_Cindy6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PERSIAN,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -1989,7 +1989,7 @@ static const struct TrainerMon sParty_Cindy6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLEFABLE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -1998,7 +1998,7 @@ static const struct TrainerMon sParty_Cindy6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WIGGLYTUFF,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2007,7 +2007,7 @@ static const struct TrainerMon sParty_Cindy6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2016,7 +2016,7 @@ static const struct TrainerMon sParty_Cindy6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MILOTIC,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2162,7 +2162,7 @@ static const struct TrainerMon sParty_Jessica4[] = {
 static const struct TrainerMon sParty_Jessica5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KECLEON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2171,7 +2171,7 @@ static const struct TrainerMon sParty_Jessica5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARBOK,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2180,7 +2180,7 @@ static const struct TrainerMon sParty_Jessica5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SEVIPER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2189,7 +2189,7 @@ static const struct TrainerMon sParty_Jessica5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MILOTIC,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2198,7 +2198,7 @@ static const struct TrainerMon sParty_Jessica5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STEELIX,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -2207,7 +2207,7 @@ static const struct TrainerMon sParty_Jessica5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2304,7 +2304,7 @@ static const struct TrainerMon sParty_Winston4[] = {
 static const struct TrainerMon sParty_Winston5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -2313,7 +2313,7 @@ static const struct TrainerMon sParty_Winston5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -2322,7 +2322,7 @@ static const struct TrainerMon sParty_Winston5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2331,7 +2331,7 @@ static const struct TrainerMon sParty_Winston5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -2340,7 +2340,7 @@ static const struct TrainerMon sParty_Winston5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_KINGS_ROCK,
     .ability = ABILITY_SLOT_1,
@@ -2349,7 +2349,7 @@ static const struct TrainerMon sParty_Winston5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -2432,7 +2432,7 @@ static const struct TrainerMon sParty_Steve4[] = {
 static const struct TrainerMon sParty_Steve5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SEVIPER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2441,7 +2441,7 @@ static const struct TrainerMon sParty_Steve5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RHYDON,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -2450,7 +2450,7 @@ static const struct TrainerMon sParty_Steve5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AGGRON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2459,7 +2459,7 @@ static const struct TrainerMon sParty_Steve5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NIDOKING,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2468,7 +2468,7 @@ static const struct TrainerMon sParty_Steve5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KANGASKHAN,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -2477,7 +2477,7 @@ static const struct TrainerMon sParty_Steve5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LAPRAS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2775,7 +2775,7 @@ static const struct TrainerMon sParty_Tony4[] = {
 static const struct TrainerMon sParty_Tony5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2784,7 +2784,7 @@ static const struct TrainerMon sParty_Tony5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2793,7 +2793,7 @@ static const struct TrainerMon sParty_Tony5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CRAWDAUNT,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2802,7 +2802,7 @@ static const struct TrainerMon sParty_Tony5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHARPEDO,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -2811,7 +2811,7 @@ static const struct TrainerMon sParty_Tony5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2820,7 +2820,7 @@ static const struct TrainerMon sParty_Tony5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -2936,7 +2936,7 @@ static const struct TrainerMon sParty_Nob4[] = {
 static const struct TrainerMon sParty_Nob5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PRIMEAPE,
     .heldItem = ITEM_KINGS_ROCK,
     .ability = ABILITY_SLOT_1,
@@ -2945,7 +2945,7 @@ static const struct TrainerMon sParty_Nob5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BLAZIKEN,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2954,7 +2954,7 @@ static const struct TrainerMon sParty_Nob5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONLEE,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -2963,7 +2963,7 @@ static const struct TrainerMon sParty_Nob5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_POLIWRATH,
     .heldItem = ITEM_WIKI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2972,7 +2972,7 @@ static const struct TrainerMon sParty_Nob5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -2981,7 +2981,7 @@ static const struct TrainerMon sParty_Nob5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -3146,7 +3146,7 @@ static const struct TrainerMon sParty_Dalton4[] = {
 static const struct TrainerMon sParty_Dalton5[] = {
     {
     .ivs = BEST_IV_SPREAD_HIDDEN_POWER_ICE,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTRODE,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -3155,7 +3155,7 @@ static const struct TrainerMon sParty_Dalton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD_HIDDEN_POWER_ICE,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_WHITE_HERB,
     .ability = ABILITY_SLOT_1,
@@ -3164,7 +3164,7 @@ static const struct TrainerMon sParty_Dalton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTABUZZ,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3173,7 +3173,7 @@ static const struct TrainerMon sParty_Dalton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MINUN,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -3182,7 +3182,7 @@ static const struct TrainerMon sParty_Dalton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD_HIDDEN_POWER_ICE,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JOLTEON,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -3191,7 +3191,7 @@ static const struct TrainerMon sParty_Dalton5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD_HIDDEN_POWER_ICE,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PIKACHU,
     .heldItem = ITEM_LIGHT_BALL,
     .ability = ABILITY_SLOT_1,
@@ -3310,7 +3310,7 @@ static const struct TrainerMon sParty_Bernie4[] = {
 static const struct TrainerMon sParty_Bernie5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FLAREON,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3319,7 +3319,7 @@ static const struct TrainerMon sParty_Bernie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARCANINE,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -3328,7 +3328,7 @@ static const struct TrainerMon sParty_Bernie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAGMAR,
     .heldItem = ITEM_WHITE_HERB,
     .ability = ABILITY_SLOT_1,
@@ -3337,7 +3337,7 @@ static const struct TrainerMon sParty_Bernie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CHARIZARD,
     .heldItem = ITEM_WIKI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3346,7 +3346,7 @@ static const struct TrainerMon sParty_Bernie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINETALES,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3355,7 +3355,7 @@ static const struct TrainerMon sParty_Bernie5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAGCARGO,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -3496,7 +3496,7 @@ static const struct TrainerMon sParty_Ethan4[] = {
 static const struct TrainerMon sParty_Ethan5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -3505,7 +3505,7 @@ static const struct TrainerMon sParty_Ethan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SANDSLASH,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3514,7 +3514,7 @@ static const struct TrainerMon sParty_Ethan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LINOONE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3523,7 +3523,7 @@ static const struct TrainerMon sParty_Ethan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3532,7 +3532,7 @@ static const struct TrainerMon sParty_Ethan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3541,7 +3541,7 @@ static const struct TrainerMon sParty_Ethan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_URSARING,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -3687,7 +3687,7 @@ static const struct TrainerMon sParty_Jeffrey4[] = {
 static const struct TrainerMon sParty_Jeffrey5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MASQUERAIN,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -3696,7 +3696,7 @@ static const struct TrainerMon sParty_Jeffrey5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DUSTOX,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3705,7 +3705,7 @@ static const struct TrainerMon sParty_Jeffrey5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BEAUTIFLY,
     .heldItem = ITEM_SILVER_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -3714,7 +3714,7 @@ static const struct TrainerMon sParty_Jeffrey5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PINSIR,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3723,7 +3723,7 @@ static const struct TrainerMon sParty_Jeffrey5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SCIZOR,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3732,7 +3732,7 @@ static const struct TrainerMon sParty_Jeffrey5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FORRETRESS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3855,7 +3855,7 @@ static const struct TrainerMon sParty_Cameron4[] = {
 static const struct TrainerMon sParty_Cameron5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SOLROCK,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3864,7 +3864,7 @@ static const struct TrainerMon sParty_Cameron5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALAKAZAM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3873,7 +3873,7 @@ static const struct TrainerMon sParty_Cameron5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ESPEON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3882,7 +3882,7 @@ static const struct TrainerMon sParty_Cameron5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLOWKING,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -3891,7 +3891,7 @@ static const struct TrainerMon sParty_Cameron5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_XATU,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -3900,7 +3900,7 @@ static const struct TrainerMon sParty_Cameron5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_EXEGGUTOR,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4033,7 +4033,7 @@ static const struct TrainerMon sParty_Jacki4[] = {
 static const struct TrainerMon sParty_Jacki5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALAKAZAM,
     .heldItem = ITEM_KINGS_ROCK,
     .ability = ABILITY_SLOT_1,
@@ -4042,7 +4042,7 @@ static const struct TrainerMon sParty_Jacki5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HYPNO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4051,7 +4051,7 @@ static const struct TrainerMon sParty_Jacki5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WOBBUFFET,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4060,7 +4060,7 @@ static const struct TrainerMon sParty_Jacki5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SLOWBRO,
     .heldItem = ITEM_WIKI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4069,7 +4069,7 @@ static const struct TrainerMon sParty_Jacki5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4078,7 +4078,7 @@ static const struct TrainerMon sParty_Jacki5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUNATONE,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4157,7 +4157,7 @@ static const struct TrainerMon sParty_Walter4[] = {
 static const struct TrainerMon sParty_Walter5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LINOONE,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -4166,7 +4166,7 @@ static const struct TrainerMon sParty_Walter5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLDUCK,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4175,7 +4175,7 @@ static const struct TrainerMon sParty_Walter5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -4184,7 +4184,7 @@ static const struct TrainerMon sParty_Walter5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARCANINE,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -4193,7 +4193,7 @@ static const struct TrainerMon sParty_Walter5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PERSIAN,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -4202,7 +4202,7 @@ static const struct TrainerMon sParty_Walter5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TAUROS,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4706,7 +4706,7 @@ static const struct TrainerMon sParty_Jerry4[] = {
 static const struct TrainerMon sParty_Jerry5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4715,7 +4715,7 @@ static const struct TrainerMon sParty_Jerry5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BANETTE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4724,7 +4724,7 @@ static const struct TrainerMon sParty_Jerry5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -4733,7 +4733,7 @@ static const struct TrainerMon sParty_Jerry5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLAYDOL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4742,7 +4742,7 @@ static const struct TrainerMon sParty_Jerry5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4751,7 +4751,7 @@ static const struct TrainerMon sParty_Jerry5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAGNETON,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -4823,7 +4823,7 @@ static const struct TrainerMon sParty_Karen4[] = {
 static const struct TrainerMon sParty_Karen5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4832,7 +4832,7 @@ static const struct TrainerMon sParty_Karen5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WHISCASH,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4841,7 +4841,7 @@ static const struct TrainerMon sParty_Karen5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4850,7 +4850,7 @@ static const struct TrainerMon sParty_Karen5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_EXPLOUD,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -4859,7 +4859,7 @@ static const struct TrainerMon sParty_Karen5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VILEPLUME,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4868,7 +4868,7 @@ static const struct TrainerMon sParty_Karen5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4955,7 +4955,7 @@ static const struct TrainerMon sParty_AnnaAndMeg4[] = {
 static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LINOONE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -4964,7 +4964,7 @@ static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -4973,7 +4973,7 @@ static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FURRET,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -4982,7 +4982,7 @@ static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -4991,7 +4991,7 @@ static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_URSARING,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5000,7 +5000,7 @@ static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONTOP,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5107,7 +5107,7 @@ static const struct TrainerMon sParty_Miguel4[] = {
 static const struct TrainerMon sParty_Miguel5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BLISSEY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5116,7 +5116,7 @@ static const struct TrainerMon sParty_Miguel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BLISSEY,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5125,7 +5125,7 @@ static const struct TrainerMon sParty_Miguel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PERSIAN,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -5134,7 +5134,7 @@ static const struct TrainerMon sParty_Miguel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BLISSEY,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -5143,7 +5143,7 @@ static const struct TrainerMon sParty_Miguel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DELCATTY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5152,7 +5152,7 @@ static const struct TrainerMon sParty_Miguel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KANGASKHAN,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -5266,7 +5266,7 @@ static const struct TrainerMon sParty_Isabel4[] = {
 static const struct TrainerMon sParty_Isabel5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PLUSLE,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -5275,7 +5275,7 @@ static const struct TrainerMon sParty_Isabel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MINUN,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5284,7 +5284,7 @@ static const struct TrainerMon sParty_Isabel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ILLUMISE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5293,7 +5293,7 @@ static const struct TrainerMon sParty_Isabel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VOLBEAT,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -5302,7 +5302,7 @@ static const struct TrainerMon sParty_Isabel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAICHU,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -5311,7 +5311,7 @@ static const struct TrainerMon sParty_Isabel5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AMPHAROS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5363,7 +5363,7 @@ static const struct TrainerMon sParty_Timothy4[] = {
 static const struct TrainerMon sParty_Timothy5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5372,7 +5372,7 @@ static const struct TrainerMon sParty_Timothy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PINSIR,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5381,7 +5381,7 @@ static const struct TrainerMon sParty_Timothy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5390,7 +5390,7 @@ static const struct TrainerMon sParty_Timothy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -5399,7 +5399,7 @@ static const struct TrainerMon sParty_Timothy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -5408,7 +5408,7 @@ static const struct TrainerMon sParty_Timothy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONLEE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5477,7 +5477,7 @@ static const struct TrainerMon sParty_Shelby4[] = {
 static const struct TrainerMon sParty_Shelby5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -5486,7 +5486,7 @@ static const struct TrainerMon sParty_Shelby5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BANETTE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5495,7 +5495,7 @@ static const struct TrainerMon sParty_Shelby5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5504,7 +5504,7 @@ static const struct TrainerMon sParty_Shelby5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GRUMPIG,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5513,7 +5513,7 @@ static const struct TrainerMon sParty_Shelby5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONTOP,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -5522,7 +5522,7 @@ static const struct TrainerMon sParty_Shelby5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5704,7 +5704,7 @@ static const struct TrainerMon sParty_Calvin4[] = {
 static const struct TrainerMon sParty_Calvin5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -5713,7 +5713,7 @@ static const struct TrainerMon sParty_Calvin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PIDGEOT,
     .heldItem = ITEM_SHARP_BEAK,
     .ability = ABILITY_SLOT_1,
@@ -5722,7 +5722,7 @@ static const struct TrainerMon sParty_Calvin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RATICATE,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_2,
@@ -5731,7 +5731,7 @@ static const struct TrainerMon sParty_Calvin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LINOONE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5740,7 +5740,7 @@ static const struct TrainerMon sParty_Calvin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MIGHTYENA,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -5749,7 +5749,7 @@ static const struct TrainerMon sParty_Calvin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DODRIO,
     .heldItem = ITEM_SHARP_BEAK,
     .ability = ABILITY_SLOT_1,
@@ -5840,7 +5840,7 @@ static const struct TrainerMon sParty_Wallace1[] = {
 static const struct TrainerMon sParty_Wallace2[] = {
     {
     .iv = 255,
-    .lvl = 77,
+    .lvl = 95,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -5848,7 +5848,7 @@ static const struct TrainerMon sParty_Wallace2[] = {
     },
     {
     .iv = 255,
-    .lvl = 75,
+    .lvl = 93,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -5856,7 +5856,7 @@ static const struct TrainerMon sParty_Wallace2[] = {
     },
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_MIRACLE_SEED,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -5864,7 +5864,7 @@ static const struct TrainerMon sParty_Wallace2[] = {
     },
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_WHISCASH,
     .heldItem = ITEM_FOCUS_BAND,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -5872,7 +5872,7 @@ static const struct TrainerMon sParty_Wallace2[] = {
     },
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 0, 0, 252},
@@ -5880,7 +5880,7 @@ static const struct TrainerMon sParty_Wallace2[] = {
     },
     {
     .iv = 255,
-    .lvl = 78,
+    .lvl = 96,
     .species = SPECIES_MILOTIC,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -6096,7 +6096,7 @@ static const struct TrainerMon sParty_Elliot4[] = {
 static const struct TrainerMon sParty_Elliot5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6105,7 +6105,7 @@ static const struct TrainerMon sParty_Elliot5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6114,7 +6114,7 @@ static const struct TrainerMon sParty_Elliot5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_MYSTIC_WATER,
     .ability = ABILITY_SLOT_1,
@@ -6123,7 +6123,7 @@ static const struct TrainerMon sParty_Elliot5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -6132,7 +6132,7 @@ static const struct TrainerMon sParty_Elliot5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6141,7 +6141,7 @@ static const struct TrainerMon sParty_Elliot5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6274,7 +6274,7 @@ static const struct TrainerMon sParty_Benjamin4[] = {
 static const struct TrainerMon sParty_Benjamin5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FORRETRESS,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -6283,7 +6283,7 @@ static const struct TrainerMon sParty_Benjamin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAWILE,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -6292,7 +6292,7 @@ static const struct TrainerMon sParty_Benjamin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SKARMORY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6301,7 +6301,7 @@ static const struct TrainerMon sParty_Benjamin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAGNETON,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6310,7 +6310,7 @@ static const struct TrainerMon sParty_Benjamin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_METAGROSS,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -6319,7 +6319,7 @@ static const struct TrainerMon sParty_Benjamin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SCIZOR,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6381,7 +6381,7 @@ static const struct TrainerMon sParty_Abigail4[] = {
 static const struct TrainerMon sParty_Abigail5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AIPOM,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -6390,7 +6390,7 @@ static const struct TrainerMon sParty_Abigail5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAPIDASH,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -6399,7 +6399,7 @@ static const struct TrainerMon sParty_Abigail5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAGNETON,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -6408,7 +6408,7 @@ static const struct TrainerMon sParty_Abigail5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTRODE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6417,7 +6417,7 @@ static const struct TrainerMon sParty_Abigail5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINJASK,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6426,7 +6426,7 @@ static const struct TrainerMon sParty_Abigail5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_WHITE_HERB,
     .ability = ABILITY_SLOT_1,
@@ -6490,7 +6490,7 @@ static const struct TrainerMon sParty_Dylan4[] = {
 static const struct TrainerMon sParty_Dylan5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DODRIO,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -6499,7 +6499,7 @@ static const struct TrainerMon sParty_Dylan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAPIDASH,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6508,7 +6508,7 @@ static const struct TrainerMon sParty_Dylan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTRODE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6517,7 +6517,7 @@ static const struct TrainerMon sParty_Dylan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINJASK,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6526,7 +6526,7 @@ static const struct TrainerMon sParty_Dylan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -6535,7 +6535,7 @@ static const struct TrainerMon sParty_Dylan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARCANINE,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -6579,7 +6579,7 @@ static const struct TrainerMon sParty_Maria4[] = {
 static const struct TrainerMon sParty_Maria5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DODRIO,
     .heldItem = ITEM_SHARP_BEAK,
     .ability = ABILITY_SLOT_1,
@@ -6588,7 +6588,7 @@ static const struct TrainerMon sParty_Maria5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAPIDASH,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -6597,7 +6597,7 @@ static const struct TrainerMon sParty_Maria5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JOLTEON,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -6606,7 +6606,7 @@ static const struct TrainerMon sParty_Maria5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CROBAT,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -6615,7 +6615,7 @@ static const struct TrainerMon sParty_Maria5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARCANINE,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -6624,7 +6624,7 @@ static const struct TrainerMon sParty_Maria5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AERODACTYL,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6715,7 +6715,7 @@ static const struct TrainerMon sParty_Isaiah4[] = {
 static const struct TrainerMon sParty_Isaiah5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6724,7 +6724,7 @@ static const struct TrainerMon sParty_Isaiah5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6733,7 +6733,7 @@ static const struct TrainerMon sParty_Isaiah5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGLER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6742,7 +6742,7 @@ static const struct TrainerMon sParty_Isaiah5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6751,7 +6751,7 @@ static const struct TrainerMon sParty_Isaiah5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLDUCK,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6760,7 +6760,7 @@ static const struct TrainerMon sParty_Isaiah5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6846,7 +6846,7 @@ static const struct TrainerMon sParty_Katelyn4[] = {
 static const struct TrainerMon sParty_Katelyn5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6855,7 +6855,7 @@ static const struct TrainerMon sParty_Katelyn5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VAPOREON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6864,7 +6864,7 @@ static const struct TrainerMon sParty_Katelyn5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6873,7 +6873,7 @@ static const struct TrainerMon sParty_Katelyn5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOREBYSS,
     .heldItem = ITEM_MYSTIC_WATER,
     .ability = ABILITY_SLOT_1,
@@ -6882,7 +6882,7 @@ static const struct TrainerMon sParty_Katelyn5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANTINE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6891,7 +6891,7 @@ static const struct TrainerMon sParty_Katelyn5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -6970,7 +6970,7 @@ static const struct TrainerMon sParty_Nicolas4[] = {
 static const struct TrainerMon sParty_Nicolas5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGDRA,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6979,7 +6979,7 @@ static const struct TrainerMon sParty_Nicolas5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DRAGONITE,
     .heldItem = ITEM_KINGS_ROCK,
     .ability = ABILITY_SLOT_1,
@@ -6988,7 +6988,7 @@ static const struct TrainerMon sParty_Nicolas5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SALAMENCE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -6997,7 +6997,7 @@ static const struct TrainerMon sParty_Nicolas5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FLYGON,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -7006,7 +7006,7 @@ static const struct TrainerMon sParty_Nicolas5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -7015,7 +7015,7 @@ static const struct TrainerMon sParty_Nicolas5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGDRA,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7225,7 +7225,7 @@ static const struct TrainerMon sParty_Robert4[] = {
 static const struct TrainerMon sParty_Robert5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SALAMENCE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7234,7 +7234,7 @@ static const struct TrainerMon sParty_Robert5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_XATU,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7243,7 +7243,7 @@ static const struct TrainerMon sParty_Robert5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PIDGEOT,
     .heldItem = ITEM_SHARP_BEAK,
     .ability = ABILITY_SLOT_1,
@@ -7252,7 +7252,7 @@ static const struct TrainerMon sParty_Robert5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7261,7 +7261,7 @@ static const struct TrainerMon sParty_Robert5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GLIGAR,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -7270,7 +7270,7 @@ static const struct TrainerMon sParty_Robert5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -7459,7 +7459,7 @@ static const struct TrainerMon sParty_Lao4[] = {
 static const struct TrainerMon sParty_Lao5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MUK,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -7468,7 +7468,7 @@ static const struct TrainerMon sParty_Lao5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VENUSAUR,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -7477,7 +7477,7 @@ static const struct TrainerMon sParty_Lao5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NIDOKING,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7486,7 +7486,7 @@ static const struct TrainerMon sParty_Lao5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WEEZING,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7495,7 +7495,7 @@ static const struct TrainerMon sParty_Lao5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_PETAYA_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7504,7 +7504,7 @@ static const struct TrainerMon sParty_Lao5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CROBAT,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -7590,7 +7590,7 @@ static const struct TrainerMon sParty_Cyndy4[] = {
 static const struct TrainerMon sParty_Cyndy5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -7599,7 +7599,7 @@ static const struct TrainerMon sParty_Cyndy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7608,7 +7608,7 @@ static const struct TrainerMon sParty_Cyndy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONLEE,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7617,7 +7617,7 @@ static const struct TrainerMon sParty_Cyndy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONCHAN,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7626,7 +7626,7 @@ static const struct TrainerMon sParty_Cyndy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -7635,7 +7635,7 @@ static const struct TrainerMon sParty_Cyndy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7711,7 +7711,7 @@ static const struct TrainerMon sParty_Madeline4[] = {
 static const struct TrainerMon sParty_Madeline5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7720,7 +7720,7 @@ static const struct TrainerMon sParty_Madeline5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CAMERUPT,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7729,7 +7729,7 @@ static const struct TrainerMon sParty_Madeline5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CASTFORM,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -7738,7 +7738,7 @@ static const struct TrainerMon sParty_Madeline5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BELLOSSOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -7747,7 +7747,7 @@ static const struct TrainerMon sParty_Madeline5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINETALES,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -7756,7 +7756,7 @@ static const struct TrainerMon sParty_Madeline5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8080,7 +8080,7 @@ static const struct TrainerMon sParty_Jenny4[] = {
 static const struct TrainerMon sParty_Jenny5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_QUAGSIRE,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -8089,7 +8089,7 @@ static const struct TrainerMon sParty_Jenny5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BLASTOISE,
     .heldItem = ITEM_MYSTIC_WATER,
     .ability = ABILITY_SLOT_1,
@@ -8098,7 +8098,7 @@ static const struct TrainerMon sParty_Jenny5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_2,
@@ -8107,7 +8107,7 @@ static const struct TrainerMon sParty_Jenny5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VAPOREON,
     .heldItem = ITEM_WIKI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8116,7 +8116,7 @@ static const struct TrainerMon sParty_Jenny5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -8125,7 +8125,7 @@ static const struct TrainerMon sParty_Jenny5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STARMIE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8300,7 +8300,7 @@ static const struct TrainerMon sParty_Diana4[] = {
 static const struct TrainerMon sParty_Diana5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINETALES,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -8309,7 +8309,7 @@ static const struct TrainerMon sParty_Diana5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VILEPLUME,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8318,7 +8318,7 @@ static const struct TrainerMon sParty_Diana5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8327,7 +8327,7 @@ static const struct TrainerMon sParty_Diana5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WIGGLYTUFF,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8336,7 +8336,7 @@ static const struct TrainerMon sParty_Diana5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JUMPLUFF,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8345,7 +8345,7 @@ static const struct TrainerMon sParty_Diana5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLEFABLE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8467,7 +8467,7 @@ static const struct TrainerMon sParty_AmyAndLiv5[] = {
 static const struct TrainerMon sParty_AmyAndLiv6[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PLUSLE,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -8476,7 +8476,7 @@ static const struct TrainerMon sParty_AmyAndLiv6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MINUN,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8485,7 +8485,7 @@ static const struct TrainerMon sParty_AmyAndLiv6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PIKACHU,
     .heldItem = ITEM_LIGHT_BALL,
     .ability = ABILITY_SLOT_1,
@@ -8494,7 +8494,7 @@ static const struct TrainerMon sParty_AmyAndLiv6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAICHU,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -8503,7 +8503,7 @@ static const struct TrainerMon sParty_AmyAndLiv6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JOLTEON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8512,7 +8512,7 @@ static const struct TrainerMon sParty_AmyAndLiv6[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_WHITE_HERB,
     .ability = ABILITY_SLOT_1,
@@ -8679,7 +8679,7 @@ static const struct TrainerMon sParty_Ernest4[] = {
 static const struct TrainerMon sParty_Ernest5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PELIPPER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8688,7 +8688,7 @@ static const struct TrainerMon sParty_Ernest5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8697,7 +8697,7 @@ static const struct TrainerMon sParty_Ernest5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -8706,7 +8706,7 @@ static const struct TrainerMon sParty_Ernest5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8715,7 +8715,7 @@ static const struct TrainerMon sParty_Ernest5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GYARADOS,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8724,7 +8724,7 @@ static const struct TrainerMon sParty_Ernest5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGLER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8956,7 +8956,7 @@ static const struct TrainerMon sParty_Edwin4[] = {
 static const struct TrainerMon sParty_Edwin5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8965,7 +8965,7 @@ static const struct TrainerMon sParty_Edwin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHIFTRY,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -8974,7 +8974,7 @@ static const struct TrainerMon sParty_Edwin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8983,7 +8983,7 @@ static const struct TrainerMon sParty_Edwin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PELIPPER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -8992,7 +8992,7 @@ static const struct TrainerMon sParty_Edwin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9001,7 +9001,7 @@ static const struct TrainerMon sParty_Edwin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_EXEGGUTOR,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9549,7 +9549,7 @@ static const struct TrainerMon sParty_Isaac4[] = {
 static const struct TrainerMon sParty_Isaac5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MIGHTYENA,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -9558,7 +9558,7 @@ static const struct TrainerMon sParty_Isaac5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SNEASEL,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -9567,7 +9567,7 @@ static const struct TrainerMon sParty_Isaac5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHARPEDO,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9576,7 +9576,7 @@ static const struct TrainerMon sParty_Isaac5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_UMBREON,
     .heldItem = ITEM_LEPPA_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9585,7 +9585,7 @@ static const struct TrainerMon sParty_Isaac5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HOUNDOOM,
     .heldItem = ITEM_WHITE_HERB,
     .ability = ABILITY_SLOT_1,
@@ -9594,7 +9594,7 @@ static const struct TrainerMon sParty_Isaac5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TYRANITAR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9759,7 +9759,7 @@ static const struct TrainerMon sParty_Lydia4[] = {
 static const struct TrainerMon sParty_Lydia5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PELIPPER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -9768,7 +9768,7 @@ static const struct TrainerMon sParty_Lydia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9777,7 +9777,7 @@ static const struct TrainerMon sParty_Lydia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AZUMARILL,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_2,
@@ -9786,7 +9786,7 @@ static const struct TrainerMon sParty_Lydia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -9795,7 +9795,7 @@ static const struct TrainerMon sParty_Lydia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DELCATTY,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -9804,7 +9804,7 @@ static const struct TrainerMon sParty_Lydia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SEAKING,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -9879,7 +9879,7 @@ static const struct TrainerMon sParty_Jackson4[] = {
 static const struct TrainerMon sParty_Jackson5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLEM,
     .heldItem = ITEM_FOCUS_BAND,
     .ability = ABILITY_SLOT_1,
@@ -9888,7 +9888,7 @@ static const struct TrainerMon sParty_Jackson5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PINSIR,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9897,7 +9897,7 @@ static const struct TrainerMon sParty_Jackson5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KECLEON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -9906,7 +9906,7 @@ static const struct TrainerMon sParty_Jackson5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -9915,7 +9915,7 @@ static const struct TrainerMon sParty_Jackson5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_URSARING,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -9924,7 +9924,7 @@ static const struct TrainerMon sParty_Jackson5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SCEPTILE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10009,7 +10009,7 @@ static const struct TrainerMon sParty_Catherine4[] = {
 static const struct TrainerMon sParty_Catherine5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -10018,7 +10018,7 @@ static const struct TrainerMon sParty_Catherine5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10027,7 +10027,7 @@ static const struct TrainerMon sParty_Catherine5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10036,7 +10036,7 @@ static const struct TrainerMon sParty_Catherine5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KECLEON,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10045,7 +10045,7 @@ static const struct TrainerMon sParty_Catherine5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JUMPLUFF,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10054,7 +10054,7 @@ static const struct TrainerMon sParty_Catherine5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VENUSAUR,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10657,7 +10657,7 @@ static const struct TrainerMon sParty_Haley4[] = {
 static const struct TrainerMon sParty_Haley5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -10666,7 +10666,7 @@ static const struct TrainerMon sParty_Haley5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUDICOLO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10675,7 +10675,7 @@ static const struct TrainerMon sParty_Haley5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -10684,7 +10684,7 @@ static const struct TrainerMon sParty_Haley5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -10693,7 +10693,7 @@ static const struct TrainerMon sParty_Haley5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VILEPLUME,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -10702,7 +10702,7 @@ static const struct TrainerMon sParty_Haley5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -10911,7 +10911,7 @@ static const struct TrainerMon sParty_James4[] = {
 static const struct TrainerMon sParty_James5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINJASK,
     .heldItem = ITEM_STARF_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -10920,7 +10920,7 @@ static const struct TrainerMon sParty_James5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_YANMA,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -10929,7 +10929,7 @@ static const struct TrainerMon sParty_James5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ARMALDO,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -10938,7 +10938,7 @@ static const struct TrainerMon sParty_James5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MASQUERAIN,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -10947,7 +10947,7 @@ static const struct TrainerMon sParty_James5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -10956,7 +10956,7 @@ static const struct TrainerMon sParty_James5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VENOMOTH,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -11180,7 +11180,7 @@ static const struct TrainerMon sParty_Trent4[] = {
 static const struct TrainerMon sParty_Trent5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TYRANITAR,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -11189,7 +11189,7 @@ static const struct TrainerMon sParty_Trent5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_OMASTAR,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -11198,7 +11198,7 @@ static const struct TrainerMon sParty_Trent5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLEM,
     .heldItem = ITEM_FOCUS_BAND,
     .ability = ABILITY_SLOT_1,
@@ -11207,7 +11207,7 @@ static const struct TrainerMon sParty_Trent5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CRADILY,
     .heldItem = ITEM_GANLON_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -11216,7 +11216,7 @@ static const struct TrainerMon sParty_Trent5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHUCKLE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -11225,7 +11225,7 @@ static const struct TrainerMon sParty_Trent5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AERODACTYL,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -11315,7 +11315,7 @@ static const struct TrainerMon sParty_KiraAndDan4[] = {
 static const struct TrainerMon sParty_KiraAndDan5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_VOLBEAT,
     .heldItem = ITEM_BRIGHT_POWDER,
     .ability = ABILITY_SLOT_1,
@@ -11324,7 +11324,7 @@ static const struct TrainerMon sParty_KiraAndDan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ILLUMISE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -11333,7 +11333,7 @@ static const struct TrainerMon sParty_KiraAndDan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NIDOKING,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -11342,7 +11342,7 @@ static const struct TrainerMon sParty_KiraAndDan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NIDOQUEEN,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -11351,7 +11351,7 @@ static const struct TrainerMon sParty_KiraAndDan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LUNATONE,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -11360,7 +11360,7 @@ static const struct TrainerMon sParty_KiraAndDan5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SOLROCK,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -11630,42 +11630,42 @@ static const struct TrainerMon sParty_WallyVR4[] = {
 static const struct TrainerMon sParty_WallyVR5[] = {
     {   
     .iv = 255,
-    .lvl = 72,
+    .lvl = 89,
     .species = SPECIES_CLEFABLE,
     .heldItem = ITEM_WIKI_BERRY,
     .moves = {MOVE_BODY_SLAM, MOVE_METEOR_MASH, MOVE_FOLLOW_ME, MOVE_TOXIC}
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 89,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_CHOICE_BAND,
     .moves = {MOVE_SKY_ATTACK, MOVE_FACADE, MOVE_STEEL_WING, MOVE_NONE}
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 90,
     .species = SPECIES_AZUMARILL,
     .heldItem = ITEM_WHITE_HERB,
     .moves = {MOVE_IRON_TAIL, MOVE_DOUBLE_EDGE, MOVE_SUPERPOWER, MOVE_HYDRO_PUMP}
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 90,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_CHESTO_BERRY,
     .moves = {MOVE_SKY_ATTACK, MOVE_HEAL_BELL, MOVE_REST, MOVE_TOXIC}
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 90,
     .species = SPECIES_GARDEVOIR,
     .heldItem = ITEM_LUM_BERRY,
     .moves = {MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_CALM_MIND, MOVE_FIRE_PUNCH}
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 90,
     .species = SPECIES_MEGANIUM,
     .heldItem = ITEM_LEFTOVERS,
     .moves = {MOVE_GRASS_WHISTLE, MOVE_SWORDS_DANCE, MOVE_EARTHQUAKE, MOVE_BODY_SLAM}
@@ -12159,7 +12159,7 @@ static const struct TrainerMon sParty_JohnAndJay4[] = {
 static const struct TrainerMon sParty_JohnAndJay5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -12168,7 +12168,7 @@ static const struct TrainerMon sParty_JohnAndJay5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -12177,7 +12177,7 @@ static const struct TrainerMon sParty_JohnAndJay5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONTOP,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -12186,7 +12186,7 @@ static const struct TrainerMon sParty_JohnAndJay5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -12195,7 +12195,7 @@ static const struct TrainerMon sParty_JohnAndJay5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -12204,7 +12204,7 @@ static const struct TrainerMon sParty_JohnAndJay5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -12291,7 +12291,7 @@ static const struct TrainerMon sParty_LilaAndRoy4[] = {
 static const struct TrainerMon sParty_LilaAndRoy5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CORSOLA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -12300,7 +12300,7 @@ static const struct TrainerMon sParty_LilaAndRoy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_SITRUS_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -12309,7 +12309,7 @@ static const struct TrainerMon sParty_LilaAndRoy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RELICANTH,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -12318,7 +12318,7 @@ static const struct TrainerMon sParty_LilaAndRoy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHARPEDO,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -12327,7 +12327,7 @@ static const struct TrainerMon sParty_LilaAndRoy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANTINE,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -12336,7 +12336,7 @@ static const struct TrainerMon sParty_LilaAndRoy5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -13446,7 +13446,7 @@ static const struct TrainerMon sParty_Roxanne4[] = {
 static const struct TrainerMon sParty_Roxanne5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_TYRANITAR,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -13454,7 +13454,7 @@ static const struct TrainerMon sParty_Roxanne5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_FLYGON,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13462,7 +13462,7 @@ static const struct TrainerMon sParty_Roxanne5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_AERODACTYL,
     .heldItem = ITEM_SOFT_SAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13470,7 +13470,7 @@ static const struct TrainerMon sParty_Roxanne5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_CRADILY,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {252, 0, 252, 0, 0, 0},
@@ -13478,7 +13478,7 @@ static const struct TrainerMon sParty_Roxanne5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ARMALDO,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13486,7 +13486,7 @@ static const struct TrainerMon sParty_Roxanne5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_NOSEPASS,
     .heldItem = ITEM_BRIGHT_POWDER,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -13611,7 +13611,7 @@ static const struct TrainerMon sParty_Brawly4[] = {
 static const struct TrainerMon sParty_Brawly5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_HITMONTOP,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -13619,7 +13619,7 @@ static const struct TrainerMon sParty_Brawly5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13627,7 +13627,7 @@ static const struct TrainerMon sParty_Brawly5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_BLAZIKEN,
     .heldItem = ITEM_WHITE_HERB,
     .evs = {0, 252, 0, 0, 252, 0},
@@ -13635,7 +13635,7 @@ static const struct TrainerMon sParty_Brawly5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13643,7 +13643,7 @@ static const struct TrainerMon sParty_Brawly5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_HERACROSS,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -13651,7 +13651,7 @@ static const struct TrainerMon sParty_Brawly5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -13783,7 +13783,7 @@ static const struct TrainerMon sParty_Wattson4[] = {
 static const struct TrainerMon sParty_Wattson5[] = {
      {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_RAICHU,
     .heldItem = ITEM_MYSTIC_WATER,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13791,7 +13791,7 @@ static const struct TrainerMon sParty_Wattson5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_LANTURN,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -13799,7 +13799,7 @@ static const struct TrainerMon sParty_Wattson5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_JOLTEON,
     .heldItem = ITEM_SPELL_TAG,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13807,7 +13807,7 @@ static const struct TrainerMon sParty_Wattson5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_PORYGON2,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 0, 252, 0, 252, 0},
@@ -13815,7 +13815,7 @@ static const struct TrainerMon sParty_Wattson5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ELECTABUZZ,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13823,7 +13823,7 @@ static const struct TrainerMon sParty_Wattson5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_MAGNET,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13962,7 +13962,7 @@ static const struct TrainerMon sParty_Flannery4[] = {
 static const struct TrainerMon sParty_Flannery5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ARCANINE,
     .heldItem = ITEM_CHARCOAL,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13970,7 +13970,7 @@ static const struct TrainerMon sParty_Flannery5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_MAGCARGO,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 0, 252, 0, 252, 0},
@@ -13978,7 +13978,7 @@ static const struct TrainerMon sParty_Flannery5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SHIFTRY,
     .heldItem = ITEM_SCOPE_LENS,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -13986,7 +13986,7 @@ static const struct TrainerMon sParty_Flannery5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_BLAZIKEN,
     .heldItem = ITEM_BLACK_BELT,
     .evs = {0, 252, 0, 0, 252, 0},
@@ -13994,7 +13994,7 @@ static const struct TrainerMon sParty_Flannery5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_TYPHLOSION,
     .heldItem = ITEM_LIECHI_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14002,7 +14002,7 @@ static const struct TrainerMon sParty_Flannery5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_TORKOAL,
     .heldItem = ITEM_WHITE_HERB,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -14148,7 +14148,7 @@ static const struct TrainerMon sParty_Norman4[] = {
 static const struct TrainerMon sParty_Norman5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SLAKING,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -14156,7 +14156,7 @@ static const struct TrainerMon sParty_Norman5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_BLISSEY,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 0, 252, 0, 0, 0},
@@ -14164,7 +14164,7 @@ static const struct TrainerMon sParty_Norman5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_TAUROS,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -14172,7 +14172,7 @@ static const struct TrainerMon sParty_Norman5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SMEARGLE,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {252, 0, 0, 252, 0, 0},
@@ -14180,7 +14180,7 @@ static const struct TrainerMon sParty_Norman5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SNORLAX,
     .heldItem = ITEM_CHESTO_BERRY,
     .evs = {252, 0, 252, 0, 0, 0},
@@ -14188,7 +14188,7 @@ static const struct TrainerMon sParty_Norman5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ZANGOOSE,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -14334,7 +14334,7 @@ static const struct TrainerMon sParty_Winona4[] = {
 static const struct TrainerMon sParty_Winona5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_DRAGONITE,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14342,7 +14342,7 @@ static const struct TrainerMon sParty_Winona5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_YANMA,
     .heldItem = ITEM_LIECHI_BERRY,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14350,7 +14350,7 @@ static const struct TrainerMon sParty_Winona5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_CHARIZARD,
     .heldItem = ITEM_FOCUS_BAND,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14358,7 +14358,7 @@ static const struct TrainerMon sParty_Winona5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SWELLOW,
     .heldItem = ITEM_STARF_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -14366,7 +14366,7 @@ static const struct TrainerMon sParty_Winona5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_TROPIUS,
     .heldItem = ITEM_SOFT_SAND,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14374,7 +14374,7 @@ static const struct TrainerMon sParty_Winona5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14520,7 +14520,7 @@ static const struct TrainerMon sParty_TateAndLiza4[] = {
 static const struct TrainerMon sParty_TateAndLiza5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_CLAYDOL,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 0, 252, 0, 0, 252},
@@ -14528,7 +14528,7 @@ static const struct TrainerMon sParty_TateAndLiza5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_UMBREON,
     .heldItem = ITEM_APICOT_BERRY,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -14536,7 +14536,7 @@ static const struct TrainerMon sParty_TateAndLiza5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_ESPEON,
     .heldItem = ITEM_STARF_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14544,7 +14544,7 @@ static const struct TrainerMon sParty_TateAndLiza5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_LUNATONE,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14552,7 +14552,7 @@ static const struct TrainerMon sParty_TateAndLiza5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_SOLROCK,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14560,7 +14560,7 @@ static const struct TrainerMon sParty_TateAndLiza5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_METAGROSS,
     .heldItem = ITEM_WIKI_BERRY,
     .evs = {0, 252, 0, 0, 252, 0},
@@ -14700,7 +14700,7 @@ static const struct TrainerMon sParty_Juan4[] = {
 static const struct TrainerMon sParty_Juan5[] = {
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_POLITOED,
     .heldItem = ITEM_WIKI_BERRY,
     .evs = {252, 0, 0, 252, 0, 0},
@@ -14708,7 +14708,7 @@ static const struct TrainerMon sParty_Juan5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_CASTFORM,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -14716,7 +14716,7 @@ static const struct TrainerMon sParty_Juan5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_WALREIN,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -14724,7 +14724,7 @@ static const struct TrainerMon sParty_Juan5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_CRAWDAUNT,
     .heldItem = ITEM_SCOPE_LENS,
     .evs = {0, 252, 0, 0, 252, 0},
@@ -14732,7 +14732,7 @@ static const struct TrainerMon sParty_Juan5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_BLASTOISE,
     .heldItem = ITEM_MYSTIC_WATER,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -14740,7 +14740,7 @@ static const struct TrainerMon sParty_Juan5[] = {
     },
     {
     .iv = 255,
-    .lvl = 65,
+    .lvl = 75,
     .species = SPECIES_KINGDRA,
     .heldItem = ITEM_CHESTO_BERRY,
     .evs = {252, 0, 0, 252, 0, 0},
@@ -14826,7 +14826,7 @@ static const struct TrainerMon sParty_Steven1[] = {
 static const struct TrainerMon sParty_Steven2[] = {
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_ARMALDO,
     .heldItem = ITEM_SCOPE_LENS,
     .evs = {0, 252, 252, 0, 0, 0},
@@ -14834,7 +14834,7 @@ static const struct TrainerMon sParty_Steven2[] = {
     },
     {
     .iv = 255,
-    .lvl = 75,
+    .lvl = 93,
     .species = SPECIES_TYRANITAR,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 252, 252, 0, 0, 0},
@@ -14842,7 +14842,7 @@ static const struct TrainerMon sParty_Steven2[] = {
     },
     {
     .iv = 255,
-    .lvl = 77,
+    .lvl = 95,
     .species = SPECIES_AERODACTYL,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -14850,7 +14850,7 @@ static const struct TrainerMon sParty_Steven2[] = {
     },
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_CRADILY,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -14858,7 +14858,7 @@ static const struct TrainerMon sParty_Steven2[] = {
     },
     {
     .iv = 255,
-    .lvl = 76,
+    .lvl = 94,
     .species = SPECIES_STEELIX,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14866,7 +14866,7 @@ static const struct TrainerMon sParty_Steven2[] = {
     },
     {
     .iv = 255,
-    .lvl = 78,
+    .lvl = 96,
     .species = SPECIES_METAGROSS,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -14987,7 +14987,7 @@ static const struct TrainerMon sParty_Andres4[] = {
 static const struct TrainerMon sParty_Andres5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GLIGAR,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_2,
@@ -14996,7 +14996,7 @@ static const struct TrainerMon sParty_Andres5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DUGTRIO,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15005,7 +15005,7 @@ static const struct TrainerMon sParty_Andres5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STEELIX,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15014,7 +15014,7 @@ static const struct TrainerMon sParty_Andres5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SWAMPERT,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15023,7 +15023,7 @@ static const struct TrainerMon sParty_Andres5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_FLYGON,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15032,7 +15032,7 @@ static const struct TrainerMon sParty_Andres5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MAROWAK,
     .heldItem = ITEM_THICK_CLUB,
     .ability = ABILITY_SLOT_1,
@@ -15098,7 +15098,7 @@ static const struct TrainerMon sParty_Cory4[] = {
 static const struct TrainerMon sParty_Cory5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15107,7 +15107,7 @@ static const struct TrainerMon sParty_Cory5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15116,7 +15116,7 @@ static const struct TrainerMon sParty_Cory5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TENTACRUEL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15125,7 +15125,7 @@ static const struct TrainerMon sParty_Cory5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WAILORD,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15134,7 +15134,7 @@ static const struct TrainerMon sParty_Cory5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SHARPEDO,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -15143,7 +15143,7 @@ static const struct TrainerMon sParty_Cory5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_POLIWRATH,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15199,7 +15199,7 @@ static const struct TrainerMon sParty_Pablo4[] = {
 static const struct TrainerMon sParty_Pablo5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLOYSTER,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15208,7 +15208,7 @@ static const struct TrainerMon sParty_Pablo5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_WALREIN,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15217,7 +15217,7 @@ static const struct TrainerMon sParty_Pablo5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_JYNX,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -15226,7 +15226,7 @@ static const struct TrainerMon sParty_Pablo5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_LAPRAS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15235,7 +15235,7 @@ static const struct TrainerMon sParty_Pablo5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SNEASEL,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15244,7 +15244,7 @@ static const struct TrainerMon sParty_Pablo5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PILOSWINE,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15306,7 +15306,7 @@ static const struct TrainerMon sParty_Koji4[] = {
 static const struct TrainerMon sParty_Koji5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BRELOOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15315,7 +15315,7 @@ static const struct TrainerMon sParty_Koji5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -15324,7 +15324,7 @@ static const struct TrainerMon sParty_Koji5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HARIYAMA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15333,7 +15333,7 @@ static const struct TrainerMon sParty_Koji5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONCHAN,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15342,7 +15342,7 @@ static const struct TrainerMon sParty_Koji5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_HITMONTOP,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15351,7 +15351,7 @@ static const struct TrainerMon sParty_Koji5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15412,7 +15412,7 @@ static const struct TrainerMon sParty_Cristin4[] = {
 static const struct TrainerMon sParty_Cristin5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_TAUROS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15421,7 +15421,7 @@ static const struct TrainerMon sParty_Cristin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MILTANK,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15430,7 +15430,7 @@ static const struct TrainerMon sParty_Cristin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GRANBULL,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -15439,7 +15439,7 @@ static const struct TrainerMon sParty_Cristin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_SNORLAX,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15448,7 +15448,7 @@ static const struct TrainerMon sParty_Cristin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STANTLER,
     .heldItem = ITEM_LIECHI_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15457,7 +15457,7 @@ static const struct TrainerMon sParty_Cristin5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_PORYGON2,
     .heldItem = ITEM_SALAC_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15523,7 +15523,7 @@ static const struct TrainerMon sParty_Fernando4[] = {
 static const struct TrainerMon sParty_Fernando5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTRODE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15532,7 +15532,7 @@ static const struct TrainerMon sParty_Fernando5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MANECTRIC,
     .heldItem = ITEM_MAGNET,
     .ability = ABILITY_SLOT_1,
@@ -15541,7 +15541,7 @@ static const struct TrainerMon sParty_Fernando5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_EXPLOUD,
     .heldItem = ITEM_SILK_SCARF,
     .ability = ABILITY_SLOT_1,
@@ -15550,7 +15550,7 @@ static const struct TrainerMon sParty_Fernando5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ELECTABUZZ,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15559,7 +15559,7 @@ static const struct TrainerMon sParty_Fernando5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_RAICHU,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -15568,7 +15568,7 @@ static const struct TrainerMon sParty_Fernando5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AMPHAROS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15629,7 +15629,7 @@ static const struct TrainerMon sParty_Sawyer4[] = {
 static const struct TrainerMon sParty_Sawyer5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_MACHAMP,
     .heldItem = ITEM_QUICK_CLAW,
     .ability = ABILITY_SLOT_1,
@@ -15638,7 +15638,7 @@ static const struct TrainerMon sParty_Sawyer5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CAMERUPT,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15647,7 +15647,7 @@ static const struct TrainerMon sParty_Sawyer5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOLEM,
     .heldItem = ITEM_FOCUS_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15656,7 +15656,7 @@ static const struct TrainerMon sParty_Sawyer5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_STEELIX,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15665,7 +15665,7 @@ static const struct TrainerMon sParty_Sawyer5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DONPHAN,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15674,7 +15674,7 @@ static const struct TrainerMon sParty_Sawyer5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_AGGRON,
     .heldItem = ITEM_CHOICE_BAND,
     .ability = ABILITY_SLOT_1,
@@ -15755,7 +15755,7 @@ static const struct TrainerMon sParty_Gabrielle4[] = {
 static const struct TrainerMon sParty_Gabrielle5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BANETTE,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15764,7 +15764,7 @@ static const struct TrainerMon sParty_Gabrielle5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_DUSCLOPS,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15773,7 +15773,7 @@ static const struct TrainerMon sParty_Gabrielle5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_XATU,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15782,7 +15782,7 @@ static const struct TrainerMon sParty_Gabrielle5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CHIMECHO,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15791,7 +15791,7 @@ static const struct TrainerMon sParty_Gabrielle5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_CLAYDOL,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15800,7 +15800,7 @@ static const struct TrainerMon sParty_Gabrielle5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ABSOL,
     .heldItem = ITEM_SCOPE_LENS,
     .ability = ABILITY_SLOT_1,
@@ -15866,7 +15866,7 @@ static const struct TrainerMon sParty_Thalia4[] = {
 static const struct TrainerMon sParty_Thalia5[] = {
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ROSELIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15875,7 +15875,7 @@ static const struct TrainerMon sParty_Thalia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_ALTARIA,
     .heldItem = ITEM_LEFTOVERS,
     .ability = ABILITY_SLOT_1,
@@ -15884,7 +15884,7 @@ static const struct TrainerMon sParty_Thalia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_KINGDRA,
     .heldItem = ITEM_CHESTO_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15893,7 +15893,7 @@ static const struct TrainerMon sParty_Thalia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_GOREBYSS,
     .heldItem = ITEM_MYSTIC_WATER,
     .ability = ABILITY_SLOT_1,
@@ -15902,7 +15902,7 @@ static const struct TrainerMon sParty_Thalia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_BELLOSSOM,
     .heldItem = ITEM_LUM_BERRY,
     .ability = ABILITY_SLOT_1,
@@ -15911,7 +15911,7 @@ static const struct TrainerMon sParty_Thalia5[] = {
     },
     {
     .ivs = BEST_IV_SPREAD,
-    .lvl = 65,
+    .lvl = 70,
     .species = SPECIES_NINETALES,
     .heldItem = ITEM_CHARCOAL,
     .ability = ABILITY_SLOT_1,
@@ -16369,7 +16369,7 @@ static const struct TrainerMon sParty_Zinnia[] = {
 static const struct TrainerMon sParty_Sidney2[] = {
     {
     .iv = 255,
-    .lvl = 67,
+    .lvl = 85,
     .species = SPECIES_NINJASK,
     .heldItem = ITEM_PETAYA_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16377,7 +16377,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
     },
     {
     .iv = 255,
-    .lvl = 68,
+    .lvl = 86,
     .species = SPECIES_SHIFTRY,
     .heldItem = ITEM_LIECHI_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16385,7 +16385,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
     },
     {
     .iv = 255,
-    .lvl = 68,
+    .lvl = 86,
     .species = SPECIES_HOUNDOOM,
     .heldItem = ITEM_CHARCOAL,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16393,7 +16393,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
     },
     {
     .iv = 255,
-    .lvl = 68,
+    .lvl = 86,
     .species = SPECIES_SHARPEDO,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16401,7 +16401,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
     },
     {
     .iv = 255,
-    .lvl = 67,
+    .lvl = 85,
     .species = SPECIES_ZANGOOSE,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16409,7 +16409,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
     },
     {
     .iv = 255,
-    .lvl = 69,
+    .lvl = 87,
     .species = SPECIES_ABSOL,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16420,7 +16420,7 @@ static const struct TrainerMon sParty_Sidney2[] = {
 static const struct TrainerMon sParty_Phoebe2[] = {
     {
     .iv = 255,
-    .lvl = 68,
+    .lvl = 86,
     .species = SPECIES_MISDREAVUS,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 0, 252, 0, 0, 0},
@@ -16428,7 +16428,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
     },
     {
     .iv = 255,
-    .lvl = 68,
+    .lvl = 86,
     .species = SPECIES_WOBBUFFET,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {252, 0, 252, 0, 0, 0},
@@ -16436,7 +16436,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
     },
     {
     .iv = 255,
-    .lvl = 69,
+    .lvl = 87,
     .species = SPECIES_NINETALES,
     .heldItem = ITEM_WHITE_HERB,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -16444,7 +16444,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
     },
     {
     .iv = 255,
-    .lvl = 69,
+    .lvl = 87,
     .species = SPECIES_MEDICHAM,
     .heldItem = ITEM_CHOICE_BAND,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16452,7 +16452,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
     },
     {
     .iv = 255,
-    .lvl = 70,
+    .lvl = 88,
     .species = SPECIES_GENGAR,
     .heldItem = ITEM_SPELL_TAG,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16460,7 +16460,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
     },
     {
     .iv = 255,
-    .lvl = 70,
+    .lvl = 88,
     .species = SPECIES_DUSCLOPS,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -16471,7 +16471,7 @@ static const struct TrainerMon sParty_Phoebe2[] = {
 static const struct TrainerMon sParty_Glacia2[] = {
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_LAPRAS,
     .heldItem = ITEM_LEFTOVERS,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -16479,7 +16479,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_PILOSWINE,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {0, 252, 0, 0, 252, 0},
@@ -16487,7 +16487,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
     },
     {
     .iv = 255,
-    .lvl = 71,
+    .lvl = 89,
     .species = SPECIES_GLALIE,
     .heldItem = ITEM_NEVER_MELT_ICE,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16495,7 +16495,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_JYNX,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16503,7 +16503,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
     },
     {
     .iv = 255,
-    .lvl = 71,
+    .lvl = 89,
     .species = SPECIES_CASTFORM,
     .heldItem = ITEM_MYSTIC_WATER,
     .evs = {0, 0, 0, 0, 252, 252},
@@ -16511,7 +16511,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_WALREIN,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {252, 0, 0, 0, 0, 252},
@@ -16522,7 +16522,7 @@ static const struct TrainerMon sParty_Glacia2[] = {
 static const struct TrainerMon sParty_Drake2[] = {
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_FERALIGATR,
     .heldItem = ITEM_QUICK_CLAW,
     .evs = {252, 252, 0, 0, 0, 0},
@@ -16530,7 +16530,7 @@ static const struct TrainerMon sParty_Drake2[] = {
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 91,
     .species = SPECIES_DRAGONITE,
     .heldItem = ITEM_BLACK_BELT,
     .evs = {0, 252, 0, 252, 0, 0},
@@ -16538,7 +16538,7 @@ static const struct TrainerMon sParty_Drake2[] = {
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_CHARIZARD,
     .heldItem = ITEM_SALAC_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16546,7 +16546,7 @@ static const struct TrainerMon sParty_Drake2[] = {
     },
     {
     .iv = 255,
-    .lvl = 72,
+    .lvl = 90,
     .species = SPECIES_SCEPTILE,
     .heldItem = ITEM_PETAYA_BERRY,
     .evs = {0, 0, 0, 252, 252, 0},
@@ -16554,7 +16554,7 @@ static const struct TrainerMon sParty_Drake2[] = {
     },
     {
     .iv = 255,
-    .lvl = 73,
+    .lvl = 91,
     .species = SPECIES_KINGDRA,
     .heldItem = ITEM_CHESTO_BERRY,
     .evs = {252, 0, 0, 0, 252, 0},
@@ -16562,7 +16562,7 @@ static const struct TrainerMon sParty_Drake2[] = {
     },
     {
     .iv = 255,
-    .lvl = 75,
+    .lvl = 93,
     .species = SPECIES_SALAMENCE,
     .heldItem = ITEM_LUM_BERRY,
     .evs = {0, 252, 0, 252, 0, 0},
