@@ -43,14 +43,14 @@ unsigned char ModLogic_OtherAbilitySlot(unsigned char slot);
 // --- Mom's services in the PC -------------------------------------------------------------------
 // Service ids, in the order of Mom's menu (data/scripts/pkmn_center_mom.inc passes the menu index).
 #define MODLOGIC_MOM_SERVICE_HYPER_TRAINING 0
-#define MODLOGIC_MOM_SERVICE_NATURE         1
-#define MODLOGIC_MOM_SERVICE_ABILITY        2
-#define MODLOGIC_MOM_SERVICE_HIDDEN_POWER   3
-#define MODLOGIC_MOM_SERVICE_MAX_EVS        4
-#define MODLOGIC_MOM_SERVICE_RELEARN_MOVES  5
-#define MODLOGIC_MOM_SERVICE_MAX_CONTEST    6
+#define MODLOGIC_MOM_SERVICE_NATURE 1
+#define MODLOGIC_MOM_SERVICE_ABILITY 2
+#define MODLOGIC_MOM_SERVICE_HIDDEN_POWER 3
+#define MODLOGIC_MOM_SERVICE_MAX_EVS 4
+#define MODLOGIC_MOM_SERVICE_RELEARN_MOVES 5
+#define MODLOGIC_MOM_SERVICE_MAX_CONTEST 6
 #define MODLOGIC_MOM_SERVICE_MAX_FRIENDSHIP 7
-#define MODLOGIC_MOM_NUM_SERVICES           8
+#define MODLOGIC_MOM_NUM_SERVICES 8
 
 // TRUE if the service can't do anything for this Pokémon, so the PC dims its icon and refuses it:
 // Eggs for every service, all IVs at maxIV (Hyper Training), all EVs at maxEV (Max EVs), all contest
@@ -66,13 +66,13 @@ unsigned char ModLogic_MomServiceIsUseless(unsigned char service, unsigned char 
 
 // --- Mom's dialogue -----------------------------------------------------------------------------
 // Story stage that picks Mom's greeting and goodbye. Later stages win.
-#define MODLOGIC_MOM_STAGE_FRESH       0 // no badges yet
-#define MODLOGIC_MOM_STAGE_BADGES      1 // 1+ badges
-#define MODLOGIC_MOM_STAGE_BEAT_DAD    2 // beat Norman at the Petalburg Gym
-#define MODLOGIC_MOM_STAGE_CRISIS      3 // Groudon/Kyogre crisis (VAR_SOOTOPOLIS_CITY_STATE 1-5)
-#define MODLOGIC_MOM_STAGE_ALL_BADGES  4 // all 8 badges
-#define MODLOGIC_MOM_STAGE_CHAMPION    5 // entered the Hall of Fame
-#define MODLOGIC_MOM_NUM_STAGES        6
+#define MODLOGIC_MOM_STAGE_FRESH 0      // no badges yet
+#define MODLOGIC_MOM_STAGE_BADGES 1     // 1+ badges
+#define MODLOGIC_MOM_STAGE_BEAT_DAD 2   // beat Norman at the Petalburg Gym
+#define MODLOGIC_MOM_STAGE_CRISIS 3     // Groudon/Kyogre crisis (VAR_SOOTOPOLIS_CITY_STATE 1-5)
+#define MODLOGIC_MOM_STAGE_ALL_BADGES 4 // all 8 badges
+#define MODLOGIC_MOM_STAGE_CHAMPION 5   // entered the Hall of Fame
+#define MODLOGIC_MOM_NUM_STAGES 6
 unsigned char ModLogic_MomDialogueStage(unsigned char numBadges, unsigned char beatDad,
                                         unsigned short sootopolisState, unsigned char champion);
 

@@ -24,12 +24,7 @@ unsigned char ModLogic_StatNature(unsigned int personality, unsigned char stored
 
 unsigned char ModLogic_HiddenPowerTypeFromIVs(const unsigned char *ivs, unsigned char numTypes, unsigned char mysteryType)
 {
-    unsigned char typeBits = ((ivs[0] & 1) << 0)
-                           | ((ivs[1] & 1) << 1)
-                           | ((ivs[2] & 1) << 2)
-                           | ((ivs[3] & 1) << 3)
-                           | ((ivs[4] & 1) << 4)
-                           | ((ivs[5] & 1) << 5);
+    unsigned char typeBits = ((ivs[0] & 1) << 0) | ((ivs[1] & 1) << 1) | ((ivs[2] & 1) << 2) | ((ivs[3] & 1) << 3) | ((ivs[4] & 1) << 4) | ((ivs[5] & 1) << 5);
     // Subtract 3 because Normal and ??? are excluded; the + 1 skips past Normal, the check skips ???.
     unsigned char type = ((numTypes - 3) * typeBits) / 63 + 1;
 
@@ -40,12 +35,7 @@ unsigned char ModLogic_HiddenPowerTypeFromIVs(const unsigned char *ivs, unsigned
 
 unsigned char ModLogic_HiddenPowerPowerFromIVs(const unsigned char *ivs)
 {
-    unsigned char powerBits = ((ivs[0] & 2) >> 1)
-                            | ((ivs[1] & 2) << 0)
-                            | ((ivs[2] & 2) << 1)
-                            | ((ivs[3] & 2) << 2)
-                            | ((ivs[4] & 2) << 3)
-                            | ((ivs[5] & 2) << 4);
+    unsigned char powerBits = ((ivs[0] & 2) >> 1) | ((ivs[1] & 2) << 0) | ((ivs[2] & 2) << 1) | ((ivs[3] & 2) << 2) | ((ivs[4] & 2) << 3) | ((ivs[5] & 2) << 4);
 
     return ((MODLOGIC_HP_MAX_POWER - MODLOGIC_HP_MIN_POWER) * powerBits) / 63 + MODLOGIC_HP_MIN_POWER;
 }

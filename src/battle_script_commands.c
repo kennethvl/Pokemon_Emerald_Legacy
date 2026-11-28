@@ -8605,7 +8605,8 @@ static void Cmd_furycuttercalc(void)
 static void Cmd_friendshiptodamagecalculation(void)
 {
     if (gBattleMoves[gCurrentMove].effect == EFFECT_RETURN)
-        gDynamicBasePower = 10 * (gBattleMons[gBattlerAttacker].friendship) / 25;
+        // 23 base + 0.4 per friendship point: 51 at a fresh Pokémon's 70, 125 at max (255)
+        gDynamicBasePower = 23 + 10 * (gBattleMons[gBattlerAttacker].friendship) / 25;
     else // EFFECT_FRUSTRATION
         gDynamicBasePower = 10 * (MAX_FRIENDSHIP - gBattleMons[gBattlerAttacker].friendship) / 25;
 
