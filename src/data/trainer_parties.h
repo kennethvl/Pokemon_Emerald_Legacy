@@ -718,15 +718,58 @@ static const struct TrainerMon sParty_Dusty4[] = {
 
 static const struct TrainerMon sParty_Dusty5[] = {
     {
-    .iv = 50,
-    .lvl = 58,
-    .species = SPECIES_DUGTRIO,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SANDSLASH,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK}
     },
     {
-    .iv = 90,
-    .lvl = 59,
-    .species = SPECIES_SANDSLASH,
-    .moves = {MOVE_DIG, MOVE_SLASH, MOVE_SAND_ATTACK, MOVE_POISON_STING}
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_DUGTRIO,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_AERIAL_ACE, MOVE_SLUDGE_BOMB}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CLAYDOL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_RAPID_SPIN, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ARMALDO,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_ROCK_BLAST, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GOLEM,
+    .heldItem = ITEM_FOCUS_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EXPLOSION, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_RELICANTH,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_REST}
     }
 };
 //Route 111 Mid Interviewer
@@ -880,14 +923,58 @@ static const struct TrainerMon sParty_Lola4[] = {
 
 static const struct TrainerMon sParty_Lola5[] = {
     {
-    .iv = 40,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_AZUMARILL,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_2,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_BRICK_BREAK, MOVE_IRON_TAIL, MOVE_SURF}
     },
     {
-    .iv = 40,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_AZUMARILL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_2,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SUBSTITUTE, MOVE_FOCUS_PUNCH, MOVE_BODY_SLAM, MOVE_SURF}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LANTURN,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_CONFUSE_RAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PELIPPER,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_QUAGSIRE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_EARTHQUAKE, MOVE_SURF, MOVE_YAWN, MOVE_REST}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_WAILORD,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_WATER_SPOUT, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_REST}
     }
 };
 // Route 109 TuberM 1 (Potential Double Battle with Edmond or Hailey)
@@ -951,10 +1038,58 @@ static const struct TrainerMon sParty_Ricky4[] = {
 
 static const struct TrainerMon sParty_Ricky5[] = {
     {
-    .iv = 40,
-    .lvl = 62,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LINOONE,
-    .moves = {MOVE_SAND_ATTACK, MOVE_PIN_MISSILE, MOVE_TAIL_WHIP, MOVE_SURF}
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BELLY_DRUM, MOVE_EXTREME_SPEED, MOVE_SHADOW_BALL, MOVE_SUBSTITUTE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GOLDUCK,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_CALM_MIND}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_KINGLER,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_BRICK_BREAK, MOVE_CRABHAMMER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TENTACRUEL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_SLUDGE_BOMB, MOVE_RAPID_SPIN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_TAUNT}
     }
 };
 //Petalburg Gym CooltrainerM Speed Room
@@ -1230,19 +1365,58 @@ static const struct TrainerMon sParty_Wilton4[] = {
 
 static const struct TrainerMon sParty_Wilton5[] = {
     {
-    .iv = 140,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MANECTRIC,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_OVERHEAT, MOVE_QUICK_ATTACK}
     },
     {
-    .iv = 140,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_WAILORD,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_WATER_SPOUT, MOVE_ICE_BEAM, MOVE_SURF, MOVE_AMNESIA}
     },
     {
-    .iv = 140,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SKARMORY,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SPIKES, MOVE_DRILL_PECK, MOVE_WHIRLWIND, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ABSOL,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_AERIAL_ACE}
     }
 };
 // Route 133 CooltrainerM
@@ -1480,19 +1654,58 @@ static const struct TrainerMon sParty_Brooke4[] = {
 
 static const struct TrainerMon sParty_Brooke5[] = {
     {
-    .iv = 140,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PELIPPER,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_TOXIC}
     },
     {
-    .iv = 140,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CAMERUPT,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_FIRE_BLAST, MOVE_ROCK_SLIDE, MOVE_EXPLOSION}
     },
     {
-    .iv = 140,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ROSELIA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPIKES, MOVE_SYNTHESIS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ALTARIA,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MANECTRIC,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_OVERHEAT, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GARDEVOIR,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH}
     }
 };
 // Trick Room 7
@@ -1757,11 +1970,58 @@ static const struct TrainerMon sParty_Cindy5[] = {
 
 static const struct TrainerMon sParty_Cindy6[] = {
     {
-    .iv = 40,
-    .lvl = 68,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DELCATTY,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_DOUBLE_EDGE, MOVE_SING, MOVE_FAINT_ATTACK, MOVE_THUNDER_WAVE}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_BATON_PASS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PERSIAN,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CLEFABLE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_CALM_MIND, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_SOFT_BOILED}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_WIGGLYTUFF,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SING, MOVE_DOUBLE_EDGE, MOVE_FIRE_BLAST, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GARDEVOIR,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MILOTIC,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC}
     }
 };
 // Mt Chimney Beauty
@@ -1901,22 +2161,58 @@ static const struct TrainerMon sParty_Jessica4[] = {
 
 static const struct TrainerMon sParty_Jessica5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_KECLEON,
-    .moves = {MOVE_BIND, MOVE_LICK, MOVE_FURY_SWIPES, MOVE_FAINT_ATTACK}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_BRICK_BREAK, MOVE_THUNDER_WAVE, MOVE_SUBSTITUTE}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ARBOK,
-    .moves = {MOVE_GLARE, MOVE_SLUDGE_BOMB, MOVE_BITE, MOVE_STOCKPILE}
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_GLARE, MOVE_SLUDGE_BOMB, MOVE_EARTHQUAKE, MOVE_IRON_TAIL}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SEVIPER,
-    .moves = {MOVE_POISON_TAIL, MOVE_SCREECH, MOVE_GLARE, MOVE_CRUNCH}
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SLUDGE_BOMB, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_FLAMETHROWER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MILOTIC,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_MIRROR_COAT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STEELIX,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_ROCK_SLIDE, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_TAUNT}
     }
 };
 //Route 104 North Rich Boy
@@ -2007,39 +2303,58 @@ static const struct TrainerMon sParty_Winston4[] = {
 
 static const struct TrainerMon sParty_Winston5[] = {
     {
-    .iv = 0,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SLAKING,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_FURY_SWIPES, MOVE_EARTHQUAKE, MOVE_YAWN, MOVE_DYNAMIC_PUNCH}
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE}
     },
     {
-    .iv = 0,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SLAKING,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_FACADE, MOVE_REST, MOVE_ENCORE, MOVE_EARTHQUAKE}
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SLASH, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_BRICK_BREAK}
     },
     {
-    .iv = 0,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SLAKING,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_YAWN, MOVE_SLACK_OFF}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_BODY_SLAM, MOVE_SLACK_OFF, MOVE_EARTHQUAKE, MOVE_YAWN}
     },
     {
-    .iv = 0,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SLAKING,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_HYPER_BEAM, MOVE_FAINT_ATTACK, MOVE_YAWN, MOVE_THUNDERBOLT}
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SUBSTITUTE, MOVE_FOCUS_PUNCH, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE}
     },
     {
-    .iv = 0,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SLAKING,
-    .heldItem = ITEM_NUGGET,
-    .moves = {MOVE_SLASH, MOVE_BLIZZARD, MOVE_YAWN, MOVE_THUNDERBOLT}
+    .heldItem = ITEM_KINGS_ROCK,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HYPER_BEAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SLAKING,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE}
     }
 };
 // Route 114 Pokemaniac
@@ -2116,14 +2431,58 @@ static const struct TrainerMon sParty_Steve4[] = {
 
 static const struct TrainerMon sParty_Steve5[] = {
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SEVIPER,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SLUDGE_BOMB, MOVE_CRUNCH, MOVE_GIGA_DRAIN, MOVE_FLAMETHROWER}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RHYDON,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_MEGAHORN, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_AGGRON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NIDOKING,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_MEGAHORN, MOVE_ICE_BEAM, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_KANGASKHAN,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LAPRAS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_HEAL_BELL}
     }
 };
 // Route 105 SwimmerM
@@ -2415,24 +2774,58 @@ static const struct TrainerMon sParty_Tony4[] = {
 
 static const struct TrainerMon sParty_Tony5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_WAILORD,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_BODY_SLAM, MOVE_REST}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CRAWDAUNT,
-    },    
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_CRABHAMMER, MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_TAUNT}
+    },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SHARPEDO,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TENTACRUEL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_SLUDGE_BOMB, MOVE_RAPID_SPIN, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LUDICOLO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE}
     }
 };
 // Dewford Gym Black Belt 1 (Bottom Left)
@@ -3102,19 +3495,58 @@ static const struct TrainerMon sParty_Ethan4[] = {
 
 static const struct TrainerMon sParty_Ethan5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SWELLOW,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_STEEL_WING}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SANDSLASH,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LINOONE,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BELLY_DRUM, MOVE_EXTREME_SPEED, MOVE_SHADOW_BALL, MOVE_SUBSTITUTE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_SPORE, MOVE_SKY_UPPERCUT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TROPIUS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SYNTHESIS, MOVE_LEECH_SEED, MOVE_GIGA_DRAIN, MOVE_AERIAL_ACE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_URSARING,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK}
     }
 };
 // Route 119 Bug Maniac 3
@@ -3254,34 +3686,58 @@ static const struct TrainerMon sParty_Jeffrey4[] = {
 
 static const struct TrainerMon sParty_Jeffrey5[] = {
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MASQUERAIN,
-    .heldItem = ITEM_NONE
+    .heldItem = ITEM_BRIGHT_POWDER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_ICE_BEAM, MOVE_SILVER_WIND, MOVE_STUN_SPORE, MOVE_GIGA_DRAIN}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DUSTOX,
-    .heldItem = ITEM_NONE
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_TOXIC, MOVE_PROTECT, MOVE_MOONLIGHT, MOVE_PSYCHIC}
     },
     {
-    .iv = 40,
-    .lvl = 59,
-    .species = SPECIES_MASQUERAIN,
-    .heldItem = ITEM_NONE
-    },
-    {
-    .iv = 40,
-    .lvl = 59,
-    .species = SPECIES_MASQUERAIN,
-    .heldItem = ITEM_SILVER_POWDER
-    },
-    {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BEAUTIFLY,
-    .heldItem = ITEM_NONE
+    .heldItem = ITEM_SILVER_POWDER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SILVER_WIND, MOVE_GIGA_DRAIN, MOVE_STUN_SPORE, MOVE_MORNING_SUN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PINSIR,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SCIZOR,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_STEEL_WING, MOVE_AERIAL_ACE, MOVE_BRICK_BREAK}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_FORRETRESS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SPIKES, MOVE_RAPID_SPIN, MOVE_EXPLOSION, MOVE_EARTHQUAKE}
     }
 };
 // Route 110 PsychicM
@@ -3398,14 +3854,58 @@ static const struct TrainerMon sParty_Cameron4[] = {
 
 static const struct TrainerMon sParty_Cameron5[] = {
     {
-    .iv = 40,
-    .lvl = 62,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SOLROCK,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_EXPLOSION}
     },
     {
-    .iv = 40,
-    .lvl = 62,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ALAKAZAM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_FIRE_PUNCH, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ESPEON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_MORNING_SUN, MOVE_BATON_PASS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SLOWKING,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_THUNDER_WAVE, MOVE_FLAMETHROWER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_XATU,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CONFUSE_RAY, MOVE_NIGHT_SHADE, MOVE_WISH}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_EXEGGUTOR,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED}
     }
 };
 // Cycling Road fPsychic
@@ -3656,22 +4156,58 @@ static const struct TrainerMon sParty_Walter4[] = {
 
 static const struct TrainerMon sParty_Walter5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LINOONE,
-    .moves = {MOVE_HEADBUTT, MOVE_SAND_ATTACK, MOVE_ODOR_SLEUTH, MOVE_FURY_SWIPES}
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_EXTREME_SPEED, MOVE_SHADOW_BALL, MOVE_IRON_TAIL, MOVE_BELLY_DRUM}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GOLDUCK,
-    .moves = {MOVE_FURY_SWIPES, MOVE_DISABLE, MOVE_CONFUSION, MOVE_PSYCH_UP}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_CALM_MIND}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MANECTRIC,
-    .moves = {MOVE_QUICK_ATTACK, MOVE_SPARK, MOVE_ODOR_SLEUTH, MOVE_ROAR}
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_OVERHEAT, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ARCANINE,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_CRUNCH, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PERSIAN,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TAUROS,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_IRON_TAIL}
     }
 };
 // Elite Four Sydney
@@ -4169,19 +4705,58 @@ static const struct TrainerMon sParty_Jerry4[] = {
 
 static const struct TrainerMon sParty_Jerry5[] = {
     {
-    .iv = 50,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GARDEVOIR,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH}
     },
     {
-    .iv = 50,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BANETTE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_KNOCK_OFF, MOVE_DESTINY_BOND}
     },
     {
-    .iv = 50,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MEDICHAM,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE, MOVE_ICE_PUNCH}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CLAYDOL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_RAPID_SPIN, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MAGNETON,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SUBSTITUTE, MOVE_TOXIC}
     }
 };
 // Route 116 School Kid
@@ -4247,24 +4822,58 @@ static const struct TrainerMon sParty_Karen4[] = {
 
 static const struct TrainerMon sParty_Karen5[] = {
     {
-    .iv = 50,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
     },
     {
-    .iv = 50,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_WHISCASH,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE}
     },
     {
-    .iv = 50,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_TROPIUS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE, MOVE_SYNTHESIS, MOVE_EARTHQUAKE}
     },
     {
-    .iv = 50,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_EXPLOUD,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_HYPER_VOICE, MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_EARTHQUAKE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_VILEPLUME,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_SLUDGE_BOMB, MOVE_AROMATHERAPY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LUDICOLO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE}
     }
 };
 // Route 121 Sr and Jr
@@ -4345,28 +4954,58 @@ static const struct TrainerMon sParty_AnnaAndMeg4[] = {
 
 static const struct TrainerMon sParty_AnnaAndMeg5[] = {
     {
-    .iv = 40,
-    .lvl = 64,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LINOONE,
-    .moves = {MOVE_GROWL, MOVE_TAIL_WHIP, MOVE_HEADBUTT, MOVE_SHADOW_BALL}
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BELLY_DRUM, MOVE_EXTREME_SPEED, MOVE_SHADOW_BALL, MOVE_PROTECT}
     },
     {
-    .iv = 40,
-    .lvl = 63,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MACHAMP,
-    .moves = {MOVE_REVENGE, MOVE_SEISMIC_TOSS, MOVE_ROCK_SLIDE, MOVE_FIRE_PUNCH}
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP, MOVE_REVENGE}
     },
     {
-    .iv = 40,
-    .lvl = 63,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_FURRET,
-    .moves = {MOVE_EXTREME_SPEED, MOVE_IRON_TAIL, MOVE_DIG, MOVE_FOCUS_ENERGY}
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FOLLOW_ME, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_BRICK_BREAK}
     },
     {
-    .iv = 40,
-    .lvl = 64,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
-    .moves = {MOVE_BODY_SLAM, MOVE_FOCUS_ENERGY, MOVE_BRICK_BREAK, MOVE_NONE}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_KNOCK_OFF}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_URSARING,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONTOP,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_HI_JUMP_KICK, MOVE_ROCK_SLIDE, MOVE_RAPID_SPIN}
     }
 };
 //Winstrate House
@@ -4467,29 +5106,58 @@ static const struct TrainerMon sParty_Miguel4[] = {
 
 static const struct TrainerMon sParty_Miguel5[] = {
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BLISSEY,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SOFT_BOILED, MOVE_SEISMIC_TOSS, MOVE_TOXIC, MOVE_THUNDER_WAVE}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BLISSEY,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SOFT_BOILED, MOVE_CALM_MIND}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PERSIAN,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_IRON_TAIL}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BLISSEY,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SOFT_BOILED, MOVE_SEISMIC_TOSS, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}
     },
     {
-    .iv = 0,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DELCATTY,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_BATON_PASS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_KANGASKHAN,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL}
     }
 };
 // Winstrate House
@@ -4597,28 +5265,58 @@ static const struct TrainerMon sParty_Isabel4[] = {
 
 static const struct TrainerMon sParty_Isabel5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PLUSLE,
-    .heldItem = ITEM_SITRUS_BERRY
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_AGILITY, MOVE_BATON_PASS, MOVE_THUNDERBOLT, MOVE_ENCORE}
     },
     {
-    .iv = 40,
-    .lvl = 54,
-    .species = SPECIES_ILLUMISE,
-    .heldItem = ITEM_SITRUS_BERRY
-    },
-    {
-    .iv = 40,
-    .lvl = 54,
-    .species = SPECIES_VOLBEAT,
-    .heldItem = ITEM_SITRUS_BERRY
-    },
-    {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MINUN,
-    .heldItem = ITEM_SITRUS_BERRY
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_ENCORE, MOVE_BATON_PASS, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ILLUMISE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_ENCORE, MOVE_WISH, MOVE_THUNDER_WAVE, MOVE_BATON_PASS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_VOLBEAT,
+    .heldItem = ITEM_BRIGHT_POWDER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_TAIL_GLOW, MOVE_BATON_PASS, MOVE_SILVER_WIND, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_RAICHU,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_FOCUS_PUNCH, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_AMPHAROS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH, MOVE_THUNDER_WAVE, MOVE_LIGHT_SCREEN}
     }
 };
 // Route 115 Surf Expert 
@@ -4664,19 +5362,58 @@ static const struct TrainerMon sParty_Timothy4[] = {
 
 static const struct TrainerMon sParty_Timothy5[] = {
     {
-    .iv = 240,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
     },
     {
-    .iv = 240,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PINSIR,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE}
     },
     {
-    .iv = 240,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HERACROSS,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONLEE,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_ROCK_SLIDE, MOVE_ENDURE, MOVE_REVERSAL}
     }
 };
 // Winstrate House
@@ -4739,19 +5476,58 @@ static const struct TrainerMon sParty_Shelby4[] = {
 
 static const struct TrainerMon sParty_Shelby5[] = {
     {
-    .iv = 240,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MEDICHAM,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE, MOVE_ICE_PUNCH}
     },
     {
-    .iv = 90,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BANETTE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_KNOCK_OFF, MOVE_DESTINY_BOND}
     },
     {
-    .iv = 240,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GRUMPIG,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_TAUNT, MOVE_REST}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONTOP,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_HI_JUMP_KICK, MOVE_EARTHQUAKE, MOVE_RAPID_SPIN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
     }
 };
 //Route 102 Youngster 1
@@ -4927,29 +5703,58 @@ static const struct TrainerMon sParty_Calvin4[] = {
 
 static const struct TrainerMon sParty_Calvin5[] = {
     {
-    .iv = 40,
-    .lvl = 51,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SWELLOW,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_STEEL_WING}
     },
     {
-    .iv = 40,
-    .lvl = 51,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PIDGEOT,
+    .heldItem = ITEM_SHARP_BEAK,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_AERIAL_ACE, MOVE_DOUBLE_EDGE, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE}
     },
     {
-    .iv = 40,
-    .lvl = 51,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RATICATE,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_2,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SUPER_FANG, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_QUICK_ATTACK}
     },
     {
-    .iv = 40,
-    .lvl = 49,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LINOONE,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BELLY_DRUM, MOVE_EXTREME_SPEED, MOVE_SHADOW_BALL, MOVE_SUBSTITUTE}
     },
     {
-    .iv = 40,
-    .lvl = 50,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MIGHTYENA,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_CRUNCH, MOVE_SHADOW_BALL, MOVE_DOUBLE_EDGE, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_DODRIO,
+    .heldItem = ITEM_SHARP_BEAK,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRILL_PECK, MOVE_DOUBLE_EDGE, MOVE_AGILITY, MOVE_STEEL_WING}
     }
 };
 // Trick House 1 (Cut) Youngster
@@ -5290,34 +6095,58 @@ static const struct TrainerMon sParty_Elliot4[] = {
 
 static const struct TrainerMon sParty_Elliot5[] = {
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_TAUNT}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_REST, MOVE_SLEEP_TALK}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_MYSTIC_WATER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_FIRE_BLAST}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_HYPER_BEAM, MOVE_IRON_TAIL}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_THUNDER_WAVE, MOVE_TAUNT, MOVE_SURF, MOVE_REST}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_HYDRO_PUMP, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE}
     }
 };
 // Route 132 Fisherman
@@ -5551,21 +6380,58 @@ static const struct TrainerMon sParty_Abigail4[] = {
 
 static const struct TrainerMon sParty_Abigail5[] = {
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_AIPOM,
-    .heldItem = ITEM_SITRUS_BERRY
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_BATON_PASS}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RAPIDASH,
-    .heldItem = ITEM_SITRUS_BERRY
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_DOUBLE_EDGE, MOVE_IRON_TAIL, MOVE_HYPNOSIS}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MAGNETON,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SUBSTITUTE, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ELECTRODE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_THUNDER_WAVE, MOVE_TAUNT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NINJASK,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_BATON_PASS, MOVE_SUBSTITUTE, MOVE_AERIAL_ACE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MANECTRIC,
+    .heldItem = ITEM_WHITE_HERB,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_OVERHEAT, MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_QUICK_ATTACK}
     }
 };
 // Route 117 Triathlete
@@ -5623,14 +6489,58 @@ static const struct TrainerMon sParty_Dylan4[] = {
 
 static const struct TrainerMon sParty_Dylan5[] = {
     {
-    .iv = 40,
-    .lvl = 37,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DODRIO,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRILL_PECK, MOVE_DOUBLE_EDGE, MOVE_QUICK_ATTACK, MOVE_STEEL_WING}
     },
     {
-    .iv = 0,
-    .lvl = 40,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RAPIDASH,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_DOUBLE_EDGE, MOVE_IRON_TAIL, MOVE_HYPNOSIS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ELECTRODE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_THUNDER_WAVE, MOVE_TAUNT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NINJASK,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_BATON_PASS, MOVE_SUBSTITUTE, MOVE_AERIAL_ACE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SWELLOW,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_ENDEAVOR}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ARCANINE,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_CRUNCH, MOVE_IRON_TAIL}
     }
 };
 // Route 117 TriathleteF
@@ -5668,14 +6578,58 @@ static const struct TrainerMon sParty_Maria4[] = {
 
 static const struct TrainerMon sParty_Maria5[] = {
     {
-    .iv = 40,
-    .lvl = 61,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DODRIO,
+    .heldItem = ITEM_SHARP_BEAK,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRILL_PECK, MOVE_DOUBLE_EDGE, MOVE_AGILITY, MOVE_STEEL_WING}
     },
     {
-    .iv = 40,
-    .lvl = 61,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RAPIDASH,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_DOUBLE_EDGE, MOVE_IRON_TAIL, MOVE_HYPNOSIS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_JOLTEON,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_BATON_PASS, MOVE_AGILITY, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CROBAT,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SLUDGE_BOMB, MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_SHADOW_BALL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ARCANINE,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_CRUNCH, MOVE_IRON_TAIL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_AERODACTYL,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_DOUBLE_EDGE}
     }
 };
 // Route 127 TriathleteM
@@ -5760,24 +6714,58 @@ static const struct TrainerMon sParty_Isaiah4[] = {
 
 static const struct TrainerMon sParty_Isaiah5[] = {
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_RAPID_SPIN, MOVE_RECOVER, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_KINGLER,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_BRICK_BREAK, MOVE_CRABHAMMER}
     },
     {
-    .iv = 40,
-    .lvl = 59,
-    .species = SPECIES_STARMIE,
-    },
-    {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LANTURN,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_CONFUSE_RAY}
     },
     {
-    .iv = 40,
-    .lvl = 59,
-    .species = SPECIES_STARMIE,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GOLDUCK,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_CALM_MIND}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TENTACRUEL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_SLUDGE_BOMB, MOVE_RAPID_SPIN, MOVE_TOXIC}
     }
 };
 // Route 126 SwimmerF
@@ -5857,9 +6845,58 @@ static const struct TrainerMon sParty_Katelyn4[] = {
 
 static const struct TrainerMon sParty_Katelyn5[] = {
     {
-    .iv = 40,
-    .lvl = 75,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_STARMIE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_VAPOREON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_TOXIC, MOVE_PROTECT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LANTURN,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_CONFUSE_RAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GOREBYSS,
+    .heldItem = ITEM_MYSTIC_WATER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_AMNESIA}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MANTINE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HAZE, MOVE_CONFUSE_RAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LUDICOLO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE}
     }
 };
 // Meteor Falls Dragon Tamer
@@ -6552,14 +7589,58 @@ static const struct TrainerMon sParty_Cyndy4[] = {
 
 static const struct TrainerMon sParty_Cyndy5[] = {
     {
-    .iv = 140,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MEDICHAM,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE, MOVE_ICE_PUNCH}
     },
     {
-    .iv = 140,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONLEE,
+    .heldItem = ITEM_SALAC_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_ROCK_SLIDE, MOVE_ENDURE, MOVE_REVERSAL}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONCHAN,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HERACROSS,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BULK_UP, MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE}
     }
 };
 // Route 113 Parasol Lady
@@ -6629,16 +7710,58 @@ static const struct TrainerMon sParty_Madeline4[] = {
 
 static const struct TrainerMon sParty_Madeline5[] = {
     {
-    .iv = 40,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ROSELIA,
-    .moves = {MOVE_LEECH_SEED, MOVE_GIGA_DRAIN, MOVE_SOLAR_BEAM, MOVE_SUNNY_DAY}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPIKES, MOVE_SYNTHESIS}
     },
     {
-    .iv = 40,
-    .lvl = 63,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CAMERUPT,
-    .moves = {MOVE_FLAMETHROWER, MOVE_TAKE_DOWN, MOVE_EARTHQUAKE, MOVE_SUNNY_DAY}
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_FIRE_BLAST, MOVE_ROCK_SLIDE, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CASTFORM,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SUNNY_DAY, MOVE_WEATHER_BALL, MOVE_SOLAR_BEAM, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BELLOSSOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_SLEEP_POWDER, MOVE_MOONLIGHT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NINETALES,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_HYPNOSIS, MOVE_WILL_O_WISP, MOVE_SUNNY_DAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TROPIUS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_SYNTHESIS, MOVE_LEECH_SEED}
     }
 };
 // Route 105 SwimmerF
@@ -7175,20 +8298,59 @@ static const struct TrainerMon sParty_Diana4[] = {
 };
 
 static const struct TrainerMon sParty_Diana5[] = {
-   {
-    .iv = 40,
-    .lvl = 56,
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_NINETALES,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_WILL_O_WISP, MOVE_CONFUSE_RAY, MOVE_SUNNY_DAY}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_VILEPLUME,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_SLUDGE_BOMB, MOVE_AROMATHERAPY}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ALTARIA,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_WIGGLYTUFF,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SING, MOVE_DOUBLE_EDGE, MOVE_FIRE_BLAST, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_JUMPLUFF,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_STUN_SPORE, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_GIGA_DRAIN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CLEFABLE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_CALM_MIND, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_SOFT_BOILED}
     }
 };
 // Route 103 Twins
@@ -7304,16 +8466,58 @@ static const struct TrainerMon sParty_AmyAndLiv5[] = {
 
 static const struct TrainerMon sParty_AmyAndLiv6[] = {
     {
-    .iv = 40,
-    .lvl = 70,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PLUSLE,
-    .moves = {MOVE_THUNDER, MOVE_CHARGE, MOVE_FAKE_TEARS, MOVE_HELPING_HAND}
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_HELPING_HAND, MOVE_ENCORE, MOVE_PROTECT}
     },
     {
-    .iv = 40,
-    .lvl = 70,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MINUN,
-    .moves = {MOVE_THUNDER, MOVE_CHARGE, MOVE_CHARM, MOVE_HELPING_HAND}
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_HELPING_HAND, MOVE_ENCORE, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PIKACHU,
+    .heldItem = ITEM_LIGHT_BALL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_PROTECT, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_RAICHU,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_THUNDER_WAVE, MOVE_PROTECT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_JOLTEON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_BATON_PASS, MOVE_PROTECT, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MANECTRIC,
+    .heldItem = ITEM_WHITE_HERB,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_OVERHEAT, MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_PROTECT}
     }
 };
 // Route 109 Sailor 1
@@ -7474,19 +8678,58 @@ static const struct TrainerMon sParty_Ernest4[] = {
 
 static const struct TrainerMon sParty_Ernest5[] = {
     {
-    .iv = 20,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PELIPPER,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_TOXIC}
     },
     {
-    .iv = 0,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
     },
     {
-    .iv = 0,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TENTACRUEL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_SLUDGE_BOMB, MOVE_RAPID_SPIN, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GYARADOS,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_TAUNT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_KINGLER,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_BRICK_BREAK, MOVE_CRABHAMMER}
     }
 };
 // Lavaridge Gym Hiker
@@ -7712,26 +8955,58 @@ static const struct TrainerMon sParty_Edwin4[] = {
 
 static const struct TrainerMon sParty_Edwin5[] = {
     {
-    .iv = 0,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LUDICOLO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE}
     },
     {
-    .iv = 40,
-    .lvl = 57,
-    .species = SPECIES_TROPIUS,
-    .heldItem = ITEM_SITRUS_BERRY
-    },
-    {
-    .iv = 40,
-    .lvl = 57,
-    .species = SPECIES_PELIPPER,
-    .heldItem = ITEM_SITRUS_BERRY
-    },
-    {
-    .iv = 0,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SHIFTRY,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_CRUNCH, MOVE_EXPLOSION, MOVE_FAKE_OUT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TROPIUS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE, MOVE_SYNTHESIS, MOVE_EARTHQUAKE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_PELIPPER,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_EXEGGUTOR,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_PSYCHIC, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED}
     }
 };
 // Victory Road Pre Champion
@@ -8483,34 +9758,58 @@ static const struct TrainerMon sParty_Lydia4[] = {
 
 static const struct TrainerMon sParty_Lydia5[] = {
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PELIPPER,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT, MOVE_TOXIC}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_AZUMARILL,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_2,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_BRICK_BREAK, MOVE_IRON_TAIL, MOVE_SURF}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ROSELIA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPIKES, MOVE_SYNTHESIS}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DELCATTY,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_BATON_PASS}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SEAKING,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_MEGAHORN, MOVE_DOUBLE_EDGE, MOVE_SURF, MOVE_AGILITY}
     }
 };
 // Route 119 Pokemon RangerM
@@ -8579,24 +9878,58 @@ static const struct TrainerMon sParty_Jackson4[] = {
 
 static const struct TrainerMon sParty_Jackson5[] = {
     {
-    .iv = 90,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GOLEM,
+    .heldItem = ITEM_FOCUS_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EXPLOSION, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE}
     },
     {
-    .iv = 90,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_PINSIR,
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE}
     },
     {
-    .iv = 90,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_KECLEON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_BRICK_BREAK, MOVE_THUNDER_WAVE, MOVE_SUBSTITUTE}
     },
     {
-    .iv = 90,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_URSARING,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SCEPTILE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_LEAF_BLADE, MOVE_DRAGON_CLAW, MOVE_SUBSTITUTE, MOVE_LEECH_SEED}
     }
 };
 // Route 119 Pokemon RangerF 
@@ -8675,14 +10008,58 @@ static const struct TrainerMon sParty_Catherine4[] = {
 
 static const struct TrainerMon sParty_Catherine5[] = {
     {
-    .iv = 90,
-    .lvl = 63,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HERACROSS,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE}
     },
     {
-    .iv = 90,
-    .lvl = 63,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ROSELIA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SPIKES, MOVE_SYNTHESIS}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_TROPIUS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE, MOVE_SYNTHESIS, MOVE_EARTHQUAKE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_KECLEON,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_BRICK_BREAK, MOVE_THUNDER_WAVE, MOVE_SUBSTITUTE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_JUMPLUFF,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SLEEP_POWDER, MOVE_LEECH_SEED, MOVE_SUBSTITUTE, MOVE_ENCORE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_VENUSAUR,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_LEECH_SEED, MOVE_SLUDGE_BOMB}
     }
 };
 // Jagged Pass Triathlete
@@ -9279,19 +10656,58 @@ static const struct TrainerMon sParty_Haley4[] = {
 
 static const struct TrainerMon sParty_Haley5[] = {
     {
-    .iv = 40,
-    .lvl = 54,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SWELLOW,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE, MOVE_QUICK_ATTACK, MOVE_STEEL_WING}
     },
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LUDICOLO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_GIGA_DRAIN, MOVE_ICE_BEAM, MOVE_RAIN_DANCE}
     },
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GARDEVOIR,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_VILEPLUME,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_SLUDGE_BOMB, MOVE_AROMATHERAPY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ALTARIA,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE}
     }
 };
 // Trick House 1 (Cut) Lass 
@@ -9898,14 +11314,58 @@ static const struct TrainerMon sParty_KiraAndDan4[] = {
 
 static const struct TrainerMon sParty_KiraAndDan5[] = {
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_VOLBEAT,
+    .heldItem = ITEM_BRIGHT_POWDER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_HELPING_HAND, MOVE_TAIL_GLOW, MOVE_THUNDERBOLT, MOVE_SILVER_WIND}
     },
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ILLUMISE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_ENCORE, MOVE_WISH, MOVE_HELPING_HAND, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NIDOKING,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_MEGAHORN, MOVE_SLUDGE_BOMB, MOVE_ICE_BEAM, MOVE_THUNDERBOLT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NIDOQUEEN,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SLUDGE_BOMB, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_LUNATONE,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_CALM_MIND, MOVE_REST}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SOLROCK,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_ROCK_SLIDE, MOVE_SHADOW_BALL, MOVE_EXPLOSION, MOVE_COSMIC_POWER}
     }
 };
 // Route 109 Seashore House Beauty
@@ -10698,28 +12158,58 @@ static const struct TrainerMon sParty_JohnAndJay4[] = {
 
 static const struct TrainerMon sParty_JohnAndJay5[] = {
     {
-    .iv = 250,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MEDICHAM,
-    .moves = {MOVE_PSYCHIC, MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_PROTECT}
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE, MOVE_ICE_PUNCH}
     },
     {
-    .iv = 250,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
-    .moves = {MOVE_BRICK_BREAK, MOVE_ROCK_TOMB, MOVE_REST, MOVE_BELLY_DRUM}
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
     },
     {
-    .iv = 250,
-    .lvl = 60,
-    .species = SPECIES_HARIYAMA,
-    .moves = {MOVE_BRICK_BREAK, MOVE_ROCK_TOMB, MOVE_REST, MOVE_BELLY_DRUM}
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONTOP,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_HI_JUMP_KICK, MOVE_ROCK_SLIDE, MOVE_RAPID_SPIN}
     },
     {
-    .iv = 250,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP, MOVE_REVENGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MEDICHAM,
-    .moves = {MOVE_PSYCHIC, MOVE_FIRE_PUNCH, MOVE_ICE_PUNCH, MOVE_PROTECT}
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_BULK_UP, MOVE_BRICK_BREAK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_FOCUS_PUNCH, MOVE_ROCK_SLIDE, MOVE_KNOCK_OFF}
     }
 };
 // Route 131 Sis and Bro note linoone needs surf
@@ -10799,25 +12289,59 @@ static const struct TrainerMon sParty_LilaAndRoy4[] = {
 };
 
 static const struct TrainerMon sParty_LilaAndRoy5[] = {
-   {
-    .iv = 150,
-    .lvl = 58,
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CORSOLA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_RECOVER, MOVE_SURF, MOVE_ROCK_SLIDE, MOVE_TOXIC}
     },
     {
-    .iv = 0,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_LANTURN,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}
     },
     {
-    .iv = 50,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_RELICANTH,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_YAWN, MOVE_REST}
     },
     {
-    .iv = 0,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_SHARPEDO,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MANTINE,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HAZE, MOVE_CONFUSE_RAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_WAILORD,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_WATER_SPOUT, MOVE_ICE_BEAM, MOVE_REST, MOVE_AMNESIA}
     }
 };
 // Route 107 Sis and Bro
@@ -13573,19 +15097,58 @@ static const struct TrainerMon sParty_Cory4[] = {
 
 static const struct TrainerMon sParty_Cory5[] = {
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_KNOCK_OFF}
     },
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_REVENGE}
     },
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_TENTACRUEL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_SLUDGE_BOMB, MOVE_RAPID_SPIN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_WAILORD,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_WATER_SPOUT, MOVE_ICE_BEAM, MOVE_REST, MOVE_AMNESIA}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_SHARPEDO,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_POLIWRATH,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_BULK_UP, MOVE_BRICK_BREAK, MOVE_SURF, MOVE_HYPNOSIS}
     }
 };
 
@@ -13742,19 +15305,58 @@ static const struct TrainerMon sParty_Koji4[] = {
 
 static const struct TrainerMon sParty_Koji5[] = {
     {
-    .iv = 40,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BRELOOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_SWORDS_DANCE}
     },
     {
-    .iv = 40,
-    .lvl = 56,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BULK_UP}
     },
     {
-    .iv = 40,
-    .lvl = 57,
-    .species = SPECIES_MACHAMP,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HARIYAMA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONCHAN,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SKY_UPPERCUT, MOVE_MACH_PUNCH, MOVE_ROCK_SLIDE, MOVE_BULK_UP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_HITMONTOP,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_FAKE_OUT, MOVE_HI_JUMP_KICK, MOVE_EARTHQUAKE, MOVE_RAPID_SPIN}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_MEDICHAM,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_HI_JUMP_KICK, MOVE_SHADOW_BALL, MOVE_ROCK_SLIDE, MOVE_ICE_PUNCH}
     }
 };
 
@@ -13920,19 +15522,58 @@ static const struct TrainerMon sParty_Fernando4[] = {
 
 static const struct TrainerMon sParty_Fernando5[] = {
     {
-    .iv = 20,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ELECTRODE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_EXPLOSION, MOVE_THUNDER_WAVE, MOVE_TAUNT}
     },
     {
-    .iv = 20,
-    .lvl = 60,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MANECTRIC,
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_CRUNCH, MOVE_OVERHEAT, MOVE_THUNDER_WAVE}
     },
     {
-    .iv = 20,
-    .lvl = 62,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_EXPLOUD,
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_HYPER_VOICE, MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_EARTHQUAKE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ELECTABUZZ,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_ICE_PUNCH, MOVE_FIRE_PUNCH, MOVE_CROSS_CHOP}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_RAICHU,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_FOCUS_PUNCH, MOVE_THUNDER_WAVE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_AMPHAROS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_FIRE_PUNCH, MOVE_THUNDER_WAVE, MOVE_LIGHT_SCREEN}
     }
 };
 
@@ -13987,19 +15628,58 @@ static const struct TrainerMon sParty_Sawyer4[] = {
 
 static const struct TrainerMon sParty_Sawyer5[] = {
     {
-    .iv = 40,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_MACHAMP,
+    .heldItem = ITEM_QUICK_CLAW,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_CROSS_CHOP, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BULK_UP}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CAMERUPT,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_FIRE_BLAST, MOVE_ROCK_SLIDE, MOVE_EXPLOSION}
     },
     {
-    .iv = 40,
-    .lvl = 59,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_GOLEM,
+    .heldItem = ITEM_FOCUS_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EXPLOSION, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_STEELIX,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_ROAR, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_DONPHAN,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_RAPID_SPIN, MOVE_DOUBLE_EDGE}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_AGGRON,
+    .heldItem = ITEM_CHOICE_BAND,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 252, 4, 0, 0, 0},
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_IRON_TAIL}
     }
 };
 
@@ -14074,24 +15754,58 @@ static const struct TrainerMon sParty_Gabrielle4[] = {
 
 static const struct TrainerMon sParty_Gabrielle5[] = {
     {
-    .iv = 0,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_BANETTE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_KNOCK_OFF, MOVE_DESTINY_BOND}
     },
     {
-    .iv = 0,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_DUSCLOPS,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_NIGHT_SHADE, MOVE_WILL_O_WISP, MOVE_PAIN_SPLIT, MOVE_ICE_BEAM}
     },
     {
-    .iv = 0,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_XATU,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_PSYCHIC, MOVE_CONFUSE_RAY, MOVE_NIGHT_SHADE, MOVE_WISH}
     },
     {
-    .iv = 0,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_CHIMECHO,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_HEAL_BELL, MOVE_TOXIC}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_CLAYDOL,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_RAPID_SPIN, MOVE_EXPLOSION}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_ABSOL,
+    .heldItem = ITEM_SCOPE_LENS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 252, 4, 252, 0, 0},
+    .moves = {MOVE_SWORDS_DANCE, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_AERIAL_ACE}
     }
 };
 
@@ -14151,19 +15865,58 @@ static const struct TrainerMon sParty_Thalia4[] = {
 
 static const struct TrainerMon sParty_Thalia5[] = {
     {
-    .iv = 0,
-    .lvl = 55,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ROSELIA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GRASS_WHISTLE, MOVE_GIGA_DRAIN, MOVE_SPIKES, MOVE_SLUDGE_BOMB}
     },
     {
-    .iv = 0,
-    .lvl = 57,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_ALTARIA,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_DRAGON_CLAW, MOVE_FLAMETHROWER, MOVE_PERISH_SONG, MOVE_REFRESH}
     },
     {
-    .iv = 40,
-    .lvl = 58,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
     .species = SPECIES_KINGDRA,
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_DRAGON_BREATH, MOVE_REST}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_GOREBYSS,
+    .heldItem = ITEM_MYSTIC_WATER,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_AMNESIA}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_BELLOSSOM,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_MOONLIGHT, MOVE_SLUDGE_BOMB}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 65,
+    .species = SPECIES_NINETALES,
+    .heldItem = ITEM_CHARCOAL,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_FIRE_BLAST, MOVE_HYPNOSIS, MOVE_WILL_O_WISP, MOVE_CONFUSE_RAY}
     }
 };
 // Trick Room 7
