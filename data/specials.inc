@@ -544,8 +544,8 @@ gSpecials::
 	def_special CheckFoundAllKecleon
 	def_special CheckGotAllKantoStarters
 	def_special UpdateGymLeaderRematch
-	def_special MomEnableEggMovesRelearner
-	def_special MomDisableEggMovesRelearner
+	def_special MomEnableRelearnerMode
+	def_special MomDisableRelearnerMode
 	def_special MomShowGreeting
 	def_special MomShowGoodbye
 	def_special MomOpenPC

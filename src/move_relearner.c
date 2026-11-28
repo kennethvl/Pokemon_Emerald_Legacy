@@ -158,8 +158,8 @@ enum {
 #define GFXTAG_UI       5525
 #define PALTAG_UI       5526
 
-// Level-up + Egg moves (Mom's relearner) + CANCEL
-#define MAX_RELEARNER_MOVES (MAX_LEVEL_UP_MOVES + EGG_MOVES_ARRAY_COUNT + 1)
+// Level-up + Egg + move tutor moves (Mom's relearner) + CANCEL
+#define MAX_RELEARNER_MOVES (MOM_RELEARNER_MAX_MOVES + 1)
 
 static EWRAM_DATA struct
 {
@@ -934,8 +934,8 @@ static void CreateLearnableMovesList(void)
     s32 i;
     u8 nickname[POKEMON_NAME_LENGTH + 1];
 
-    if (gRelearnerIncludesEggMoves)
-        sMoveRelearnerStruct->numMenuChoices = GetRelearnerMovesWithEggMoves(GetRelearnerMon(), sMoveRelearnerStruct->movesToLearn);
+    if (gRelearnerMomMode)
+        sMoveRelearnerStruct->numMenuChoices = GetMomRelearnerMoves(GetRelearnerMon(), sMoveRelearnerStruct->movesToLearn);
     else if (FlagGet(FLAG_EGG_MOVES_TUTOR))
         sMoveRelearnerStruct->numMenuChoices = GetEggMoves(GetRelearnerMon(), sMoveRelearnerStruct->movesToLearn);
     else

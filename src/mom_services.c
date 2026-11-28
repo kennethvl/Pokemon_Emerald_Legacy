@@ -321,29 +321,29 @@ void Mom_ApplyHiddenPower(struct BoxPokemon *boxMon, u8 type)
 
 // ---- Move Relearner ----
 
-// Number of level-up and Egg moves the Pokémon could relearn.
+// Number of level-up, Egg and move tutor moves the Pokémon could learn from Mom.
 u8 Mom_CountMovesToRelearn(struct BoxPokemon *boxMon)
 {
     struct Pokemon mon;
-    bool8 includeEggMoves = gRelearnerIncludesEggMoves;
+    bool8 momMode = gRelearnerMomMode;
     u8 count;
 
     BoxMonToMon(boxMon, &mon);
-    gRelearnerIncludesEggMoves = TRUE;
+    gRelearnerMomMode = TRUE;
     count = GetNumberOfRelearnableMoves(&mon);
-    gRelearnerIncludesEggMoves = includeEggMoves;
+    gRelearnerMomMode = momMode;
     return count;
 }
 
-// Mom's Move Relearner offers Egg moves as well as level-up moves; her menu turns this off again.
-void MomEnableEggMovesRelearner(void)
+// Mom's Move Relearner offers Egg and move tutor moves as well as level-up moves; her menu turns this off again.
+void MomEnableRelearnerMode(void)
 {
-    gRelearnerIncludesEggMoves = TRUE;
+    gRelearnerMomMode = TRUE;
 }
 
-void MomDisableEggMovesRelearner(void)
+void MomDisableRelearnerMode(void)
 {
-    gRelearnerIncludesEggMoves = FALSE;
+    gRelearnerMomMode = FALSE;
 }
 
 // ---- Greetings and goodbyes, by story stage (see ModLogic_MomDialogueStage) ----

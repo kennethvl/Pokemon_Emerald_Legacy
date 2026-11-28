@@ -2992,7 +2992,7 @@ static void CB2_MomReturnFromRelearner(void)
             *dest = sMomRelearnMon.box;
         sMomRelearnTarget.inBox = FALSE;
     }
-    gRelearnerIncludesEggMoves = FALSE;
+    gRelearnerMomMode = FALSE;
     sWhichToReshow = 0xFF;
     CB2_ReturnToPokeStorage();
 }
@@ -3236,7 +3236,7 @@ static void Task_MomService(u8 taskId)
                 target = &sMomRelearnMon;
             }
             FlagClear(FLAG_EGG_MOVES_TUTOR);
-            gRelearnerIncludesEggMoves = TRUE;
+            gRelearnerMomMode = TRUE;
             FreePokeStorageData();
             ShowMoveRelearnerForMon(target, CB2_MomReturnFromRelearner);
             DestroyTask(taskId);

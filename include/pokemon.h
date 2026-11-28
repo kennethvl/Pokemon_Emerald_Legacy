@@ -2,6 +2,8 @@
 #define GUARD_POKEMON_H
 
 #include "sprite.h"
+#include "constants/daycare.h"
+#include "constants/party_menu.h"
 
 // Property labels for Get(Box)MonData / Set(Box)MonData
 enum {
@@ -513,8 +515,10 @@ bool8 TryIncrementMonLevel(struct Pokemon *mon);
 u32 CanMonLearnTMHM(struct Pokemon *mon, u8 tm);
 u32 CanSpeciesLearnTMHM(u16 species, u8 tm);
 u8 GetMoveRelearnerMoves(struct Pokemon *mon, u16 *moves);
-u8 GetRelearnerMovesWithEggMoves(struct Pokemon *mon, u16 *moves);
-extern bool8 gRelearnerIncludesEggMoves;
+// Level-up + Egg + move tutor moves (Mom's Move Relearner)
+#define MOM_RELEARNER_MAX_MOVES (MAX_LEVEL_UP_MOVES + EGG_MOVES_ARRAY_COUNT + TUTOR_MOVE_COUNT)
+u8 GetMomRelearnerMoves(struct Pokemon *mon, u16 *moves);
+extern bool8 gRelearnerMomMode;
 u8 GetLevelUpMovesBySpecies(u16 species, u16 *moves);
 u8 GetNumberOfRelearnableMoves(struct Pokemon *mon);
 u16 SpeciesToPokedexNum(u16 species);

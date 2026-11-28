@@ -42,8 +42,8 @@ void Mom_ApplyHiddenPower(struct BoxPokemon *boxMon, u8 type);
 u8 Mom_CountMovesToRelearn(struct BoxPokemon *boxMon);
 
 // Specials
-void MomEnableEggMovesRelearner(void);
-void MomDisableEggMovesRelearner(void);
+void MomEnableRelearnerMode(void);
+void MomDisableRelearnerMode(void);
 void MomShowGreeting(void);
 void MomShowGoodbye(void);
 

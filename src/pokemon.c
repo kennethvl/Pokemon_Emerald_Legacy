@@ -78,8 +78,8 @@ static u8 CopyMonToPC(struct Pokemon *mon);
 EWRAM_DATA static struct LevelMoveCursor sLearningMoveCursor = {0};
 EWRAM_DATA u8 gPlayerPartyCount = 0;
 EWRAM_DATA u8 gEnemyPartyCount = 0;
-// Set by Mom's Move Relearner: the relearner offers both level-up and Egg moves.
-EWRAM_DATA bool8 gRelearnerIncludesEggMoves = FALSE;
+// Set by Mom's Move Relearner: the relearner offers level-up, Egg and move tutor moves.
+EWRAM_DATA bool8 gRelearnerMomMode = FALSE;
 EWRAM_DATA struct Pokemon gPlayerParty[PARTY_SIZE] = {0};
 EWRAM_DATA struct Pokemon gEnemyParty[PARTY_SIZE] = {0};
 EWRAM_DATA struct SpriteTemplate gMultiuseSpriteTemplate = {0};
@@ -6434,25 +6434,42 @@ u8 GetMoveRelearnerMoves(struct Pokemon *mon, u16 *moves)
     return numMoves;
 }
 
-// Level-up moves the Pokémon can relearn, followed by its Egg moves that it doesn't already know.
-// `moves` must hold MAX_LEVEL_UP_MOVES + EGG_MOVES_ARRAY_COUNT entries.
-u8 GetRelearnerMovesWithEggMoves(struct Pokemon *mon, u16 *moves)
+// Adds `move` to `moves` unless the Pokémon already knows it or it is already in the list.
+static u8 AddMomRelearnerMove(struct Pokemon *mon, u16 *moves, u8 numMoves, u16 move)
+{
+    u8 i;
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (GetMonData(mon, MON_DATA_MOVE1 + i) == move)
+            return numMoves;
+    }
+    for (i = 0; i < numMoves; i++)
+    {
+        if (moves[i] == move)
+            return numMoves;
+    }
+    moves[numMoves++] = move;
+    return numMoves;
+}
+
+// Mom's Move Relearner: the level-up moves the Pokémon can relearn, then its Egg moves, then the move
+// tutor moves its species can learn, skipping moves it already knows.
+// `moves` must hold MOM_RELEARNER_MAX_MOVES entries.
+u8 GetMomRelearnerMoves(struct Pokemon *mon, u16 *moves)
 {
     u16 eggMoves[EGG_MOVES_ARRAY_COUNT];
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
     u8 numMoves = GetMoveRelearnerMoves(mon, moves);
     u8 numEggMoves = GetEggMoves(mon, eggMoves);
-    u8 i, j;
+    u8 i;
 
     for (i = 0; i < numEggMoves; i++)
+        numMoves = AddMomRelearnerMove(mon, moves, numMoves, eggMoves[i]);
+    for (i = 0; i < TUTOR_MOVE_COUNT; i++)
     {
-        for (j = 0; j < MAX_MON_MOVES && GetMonData(mon, MON_DATA_MOVE1 + j) != eggMoves[i]; j++)
-            ;
-        if (j < MAX_MON_MOVES)
-            continue;
-        for (j = 0; j < numMoves && moves[j] != eggMoves[i]; j++)
-            ;
-        if (j == numMoves)
-            moves[numMoves++] = eggMoves[i];
+        if (CanLearnTutorMove(species, i))
+            numMoves = AddMomRelearnerMove(mon, moves, numMoves, gTutorMoves[i]);
     }
     return numMoves;
 }
@@ -6490,11 +6507,11 @@ u8 GetNumberOfRelearnableMoves(struct Pokemon *mon)
     if (species == SPECIES_EGG)
         return 0;
 
-    if (gRelearnerIncludesEggMoves)
+    if (gRelearnerMomMode)
     {
-        u16 allMoves[MAX_LEVEL_UP_MOVES + EGG_MOVES_ARRAY_COUNT];
+        u16 allMoves[MOM_RELEARNER_MAX_MOVES];
 
-        return GetRelearnerMovesWithEggMoves(mon, allMoves);
+        return GetMomRelearnerMoves(mon, allMoves);
     }
 
     for (i = 0; i < MAX_MON_MOVES; i++)
