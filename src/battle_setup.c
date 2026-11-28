@@ -1585,29 +1585,20 @@ static void SetRematchIdForTrainer(const struct RematchTrainer *table, u32 table
     gSaveBlock1Ptr->trainerRematches[tableId] = i;
 }
 
-static bool32 UpdateRandomTrainerRematches(const struct RematchTrainer *table, u16 mapGroup, u16 mapNum)
+// Every registered trainer that isn't already waiting for a rematch becomes ready again.
+// Covers the regular trainers plus Victory Road Wally (once beaten), as in vanilla's map-entry check.
+static void SetAllRegisteredTrainersReadyForRematch(void)
 {
     s32 i;
-    bool32 ret = FALSE;
 
     for (i = 0; i <= REMATCH_SPECIAL_TRAINER_START; i++)
     {
-        if (table[i].mapGroup == mapGroup && table[i].mapNum == mapNum && !IsRematchForbidden(i))
-        {
-            if (gSaveBlock1Ptr->trainerRematches[i] != 0)
-            {
-                // Trainer already wants a rematch. Don't bother updating it.
-                ret = TRUE;
-            }
-            else if (FlagGet(FLAG_MATCH_CALL_REGISTERED + i))
-            {
-                SetRematchIdForTrainer(table, i);
-                ret = TRUE;
-            }
-        }
+        if (!IsRematchForbidden(i)
+         && gSaveBlock1Ptr->trainerRematches[i] == 0
+         && FlagGet(FLAG_MATCH_CALL_REGISTERED + i)
+         && HasTrainerBeenFought(gRematchTable[i].trainerIds[0]))
+            SetRematchIdForTrainer(gRematchTable, i);
     }
-
-    return ret;
 }
 
 void UpdateRematchIfDefeated(s32 rematchTableId)
@@ -1784,18 +1775,10 @@ void IncrementRematchStepCounter(void)
     }
 }
 
-static bool32 IsRematchStepCounterMaxed(void)
-{
-    if (HasAtLeastFiveBadges() && gSaveBlock1Ptr->trainerRematchStepCounter >= STEP_COUNTER_MAX)
-        return TRUE;
-    else
-        return FALSE;
-}
-
+// Registered trainers are always ready for a rematch, so this no longer waits for badges or steps.
 void TryUpdateRandomTrainerRematches(u16 mapGroup, u16 mapNum)
 {
-    if (IsRematchStepCounterMaxed() && UpdateRandomTrainerRematches(gRematchTable, mapGroup, mapNum) == TRUE)
-        gSaveBlock1Ptr->trainerRematchStepCounter = 0;
+    SetAllRegisteredTrainersReadyForRematch();
 }
 
 bool32 DoesSomeoneWantRematchIn(u16 mapGroup, u16 mapNum)

@@ -1860,8 +1860,9 @@ static int GetNumOwnedBadges(void)
 // Whether or not a trainer calling the player from a different route should request a battle
 static bool32 ShouldTrainerRequestBattle(int matchCallId)
 {
-    // Any registered trainer the player has already beaten always asks for a rematch.
-    return HasTrainerBeenFought(gRematchTable[matchCallId].trainerIds[0]);
+    // Rematches are set up on map load instead (every registered trainer is always ready),
+    // so calls from another route are just chat and never request a battle.
+    return FALSE;
 }
 
 static u16 GetFrontierStreakInfo(u16 facilityId, u32 *topicTextId)
