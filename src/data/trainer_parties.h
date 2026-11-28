@@ -840,16 +840,58 @@ static const struct TrainerMon sParty_GabbyAndTy5[] = {
 
 static const struct TrainerMon sParty_GabbyAndTy6[] = {
     {
-    .iv = 250,
-    .lvl = 42,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
     .species = SPECIES_MAGNETON,
-    .moves = {MOVE_SONIC_BOOM, MOVE_THUNDER_WAVE, MOVE_METAL_SOUND, MOVE_THUNDERBOLT}
+    .heldItem = ITEM_MAGNET,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_METAL_SOUND, MOVE_PROTECT}
     },
     {
-    .iv = 250,
-    .lvl = 42,
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
     .species = SPECIES_EXPLOUD,
-    .moves = {MOVE_ASTONISH, MOVE_STOMP, MOVE_SUPERSONIC, MOVE_HYPER_VOICE}
+    .heldItem = ITEM_SILK_SCARF,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 128, 0, 252, 128, 0},
+    .moves = {MOVE_HYPER_VOICE, MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_PROTECT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
+    .species = SPECIES_PORYGON2,
+    .heldItem = ITEM_LEFTOVERS,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 0, 0, 128, 128},
+    .moves = {MOVE_TRI_ATTACK, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_RECOVER}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
+    .species = SPECIES_ELECTRODE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {0, 0, 4, 252, 252, 0},
+    .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TAUNT, MOVE_PROTECT}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
+    .species = SPECIES_LANTURN,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 4, 0, 252, 0},
+    .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_CONFUSE_RAY}
+    },
+    {
+    .ivs = BEST_IV_SPREAD,
+    .lvl = 70,
+    .species = SPECIES_SMEARGLE,
+    .heldItem = ITEM_LUM_BERRY,
+    .ability = ABILITY_SLOT_1,
+    .evs = {252, 0, 128, 0, 0, 128},
+    .moves = {MOVE_FOLLOW_ME, MOVE_SPORE, MOVE_FAKE_OUT, MOVE_HELPING_HAND}
     }
 };
 // Route 109 TuberF 2 (Potential Double Battle with Chandler)
